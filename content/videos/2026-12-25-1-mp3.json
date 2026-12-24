@@ -1,0 +1,10 @@
+{"id":"2026-12-25-1-mp3","product":"mp3","music":"pulse",
+ "title":"Put your headphones on 🎧 3D and 8D sound on your own songs #shorts",
+ "caption":"Turn any song on your phone into 3D or 8D sound. Ampli Space works offline, no account needed.",
+ "shots":[
+  {"vo":"Put your headphones on. Now listen.","objs":[["T","Headphones<br>on 🎧",{"size":150,"y":-700}],["PH","mp3/np",{"w":600,"y":260}]]},
+  {"vo":"Ampli Space turns any song into 3D or 8D sound.","objs":[["PH","mp3/settings-space"]],"fx":"focus","focus":[0,-215,-450],"l1":"Ampli Space","l2":"*3D* · *8D*"},
+  {"vo":"Karaoke mode even pulls the singer's voice out, so you can sing.","objs":[["PH","mp3/settings-space"]],"fx":"focus","focus":[0,-50,-450],"l1":"Karaoke","l2":"Sing it *yourself*"},
+  {"vo":"All offline, on the music already on your phone.","objs":[["PH","mp3/np-night2"]],"fx":"push","l1":"Your own songs","l2":"*Offline.*"}
+ ],
+ "end_vo":"Ampli. Free on Google Play. A product by Ampli."}

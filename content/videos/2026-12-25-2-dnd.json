@@ -1,0 +1,10 @@
+{"id":"2026-12-25-2-dnd","product":"dnd","music":"pulse",
+ "title":"Can you spot the trap? 👀 #shorts",
+ "caption":"Look again. In Do Not Die, the floor can lie. How far can you get before you fall?",
+ "shots":[
+  {"vo":"Can you spot the trap?","objs":[["T","Spot the<br>trap 👀",{"size":180,"y":-560}],["WIDE","dnd/play2",{"y":160}]]},
+  {"vo":"Look again. The floor is lying.","objs":[["WIDE","dnd/play1"]],"fx":"focus","focus":[-120,60,-300],"l1":"Look closely","l2":"The floor *lies*"},
+  {"vo":"One step, and you're in the pit.","objs":[["WIDE","dnd/pit"]],"fx":"punch","tr":"hit","l1":"Too late","l2":"*The pit.*"},
+  {"vo":"Help Zuno find the long way home.","objs":[["WIDE","dnd/title"]],"fx":"drift","l1":"Do Not Die","l2":"Get him *home*"}
+ ],
+ "end_vo":"Do Not Die. Free on Google Play. A product by Ampli."}
