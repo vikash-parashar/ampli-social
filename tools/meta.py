@@ -54,7 +54,8 @@ def fb_source(vid):
 def ig_safe(path):
     """Re-encode to Instagram's Reels spec (H.264 high@4.1, <=8 Mbps, closed GOP, AAC 48 kHz stereo)."""
     out = path.replace("final.mp4", "ig.mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease:in_range=auto:out_range=tv,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30",
+        "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
         "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "medium", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M",
         "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-flags", "+cgop", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
         "-movflags", "+faststart", out], check=True)

@@ -8,7 +8,7 @@ const { chromium } = require('playwright'); const { spawn } = require('child_pro
   await p.addInitScript(fs.readFileSync(path.join(eng, 'styles/_h.js'), 'utf8') + '\n' + fs.readFileSync(path.join(work, 'style.js'), 'utf8'));
   await p.goto('file://' + path.join(eng, plan.land ? 'engine-land.html' : 'engine.html')); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(500);
   if (stills) { for (const t of stills.split(',').map(Number)) { await p.evaluate(t => render(t), t); await p.screenshot({ path: path.join(work, `still-${t}.jpg`), type: 'jpeg', quality: 70 }); } await b.close(); return; }
-  const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(work, 'video.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-vf', 'scale=out_range=tv', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-movflags', '+faststart', path.join(work, 'video.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
   const NF = Math.round(plan.dur * 30);
   for (let f = 0; f < NF; f++) { await p.evaluate(t => render(t), f / 30); const buf = await p.screenshot({ type: 'jpeg', quality: 92 }); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); }
   ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close(); console.log('rendered', NF, 'frames');
