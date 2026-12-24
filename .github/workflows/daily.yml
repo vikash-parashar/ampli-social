@@ -7,6 +7,7 @@ on:
     inputs:
       spec: {description: "content/videos/<id>.json to make now", required: false}
       upload: {description: "upload to YouTube", type: boolean, default: true}
+      meta: {description: "also post to Facebook + Instagram", type: boolean, default: true}
 permissions:
   contents: write
 concurrency: daily-video
@@ -18,6 +19,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - name: pick spec
@@ -55,11 +57,17 @@ jobs:
         with:
           name: video
           path: work/*/final.mp4
-      - if: steps.pick.outputs.spec != '' && (github.event_name == 'schedule' || inputs.upload) && env.YT_REFRESH_TOKEN != ''
-        name: upload youtube
+      - if: steps.pick.outputs.spec != '' && (github.event_name == 'schedule' || inputs.upload || inputs.meta)
+        name: upload youtube + facebook + instagram
         run: |
           spec="${{ steps.pick.outputs.spec }}"; id=$(basename $spec .json)
-          vid=$(python3 tools/youtube.py "$spec" "work/$id")
-          python3 tools/record.py "$spec" "$vid"
+          vid=""; meta=""
+          if [ -n "$YT_REFRESH_TOKEN" ] && [ "${{ github.event_name == 'schedule' || inputs.upload }}" = "true" ]; then
+            vid=$(python3 tools/youtube.py "$spec" "work/$id")
+          fi
+          if [ -n "$META_PAGE_TOKEN" ] && [ "${{ github.event_name == 'schedule' || inputs.meta }}" = "true" ]; then
+            meta=$(python3 tools/meta.py "$spec" "work/$id" both)
+          fi
+          python3 tools/record.py "$spec" "$vid" "$meta"
           git config user.name "ampli-bot"; git config user.email "actions@users.noreply.github.com"
           git add posted.json && git commit -m "posted $id" && git push
