@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Post work/<id>/final.mp4 as a Facebook Reel and an Instagram Reel. Stdlib only.
-Env: META_PAGE_TOKEN (Page access token of "Ampli Apps"). Usage: meta.py <spec> <work> [fb|ig|both]
+Env: META_PAGE_TOKEN (Page access token of "Ampli Apps"). Usage: meta.py <spec> <work> [fb|ig|both] [fb_video_id]
+Instagram gets the video by URL from the Facebook copy (direct upload fails for IG), so fb runs first.
 Prints JSON {"fb": <video id>, "ig": <media id>}."""
 import json, os, sys, time, urllib.request, urllib.parse, urllib.error
 
@@ -43,13 +44,16 @@ def fb_reel(path, text):
          "video_state": "PUBLISHED", "description": text})
     return vid
 
-def ig_reel(path, text):
-    c = call("POST", f"{G}/{IG_USER}/media", {"media_type": "REELS", "upload_type": "resumable",
-             "caption": text, "share_to_feed": "true"})
-    cid = c["id"]; size = os.path.getsize(path)
-    with open(path, "rb") as f:
-        call("POST", f"https://rupload.facebook.com/ig-api-upload/{V}/{cid}", data=f.read(),
-             headers={"offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"})
+def fb_source(vid):
+    for _ in range(40):  # FB needs a moment to process before the source URL exists
+        src = call("GET", f"{G}/{vid}", {"fields": "source,status"}).get("source")
+        if src: return src
+        time.sleep(15)
+    raise SystemExit("facebook video has no source url yet")
+
+def ig_reel(video_url, text):
+    cid = call("POST", f"{G}/{IG_USER}/media", {"media_type": "REELS", "video_url": video_url,
+             "caption": text, "share_to_feed": "true"})["id"]
     for _ in range(60):  # wait up to ~10 min for processing
         st = call("GET", f"{G}/{cid}", {"fields": "status_code,status"})
         if st.get("status_code") == "FINISHED": break
@@ -57,11 +61,15 @@ def ig_reel(path, text):
         time.sleep(10)
     return call("POST", f"{G}/{IG_USER}/media_publish", {"creation_id": cid})["id"]
 
-def main(spec_path, work, which="both"):
-    spec = json.load(open(spec_path)); path = f"{work}/final.mp4"; text = caption(spec); out = {}
-    if which in ("fb", "both"): out["fb"] = fb_reel(path, text)
-    if which in ("ig", "both"): out["ig"] = ig_reel(path, text)
-    print(json.dumps(out)); return out
+def main(spec_path, work, which="both", fb_vid=""):
+    spec = json.load(open(spec_path)); path = f"{work}/final.mp4"; text = caption(spec); out = {}; ok = True
+    try:
+        if which in ("fb", "both"): fb_vid = out["fb"] = fb_reel(path, text)
+        if which in ("ig", "both"): out["ig"] = ig_reel(fb_source(fb_vid), text)
+    except SystemExit as e:
+        sys.stderr.write(f"{e}\n"); ok = False
+    print(json.dumps(out)); return ok
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "both")
+    a = sys.argv
+    sys.exit(0 if main(a[1], a[2], a[3] if len(a) > 3 else "both", a[4] if len(a) > 4 else "") else 1)

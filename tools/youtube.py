@@ -3,8 +3,12 @@
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Usage: youtube.py <spec> <work>"""
 import json, os, sys, urllib.request, urllib.parse, urllib.error
 
+CLIENT_ID = "961467669419-vg43b8612c99c9bp6kqn8e8nnme5i451.apps.googleusercontent.com"  # GCP "Ampli", client "ampli-social"
+
 def token():
-    e = {k: os.environ[k].strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")}
+    e = {k: os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")}
+    if not e["YT_CLIENT_ID"].endswith(".apps.googleusercontent.com"):  # client ID is public; fall back to ours
+        e["YT_CLIENT_ID"] = CLIENT_ID
     d = urllib.parse.urlencode({"client_id": e["YT_CLIENT_ID"], "client_secret": e["YT_CLIENT_SECRET"],
         "refresh_token": e["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
     try:

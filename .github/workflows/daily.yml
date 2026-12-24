@@ -9,6 +9,8 @@ on:
       spec: {description: "content/videos/<id>.json to make now", required: false}
       upload: {description: "upload to YouTube", type: boolean, default: true}
       meta: {description: "also post to Facebook + Instagram", type: boolean, default: true}
+      meta_only: {description: "fb, ig or both (ig needs fb_video for a re-try)", required: false, default: "both"}
+      fb_video: {description: "existing Facebook video id for an Instagram re-try", required: false}
 permissions:
   contents: write
 concurrency: daily-video
@@ -67,9 +69,9 @@ jobs:
             vid=$(python3 tools/youtube.py "$spec" "work/$id") || { echo "::error::YouTube upload failed"; fail=1; }
           fi
           if [ -n "$META_PAGE_TOKEN" ] && [ "${{ github.event_name == 'schedule' || inputs.meta }}" = "true" ]; then
-            meta=$(python3 tools/meta.py "$spec" "work/$id" both) || { echo "::error::Facebook/Instagram upload failed"; fail=1; }
+            meta=$(python3 tools/meta.py "$spec" "work/$id" "${{ inputs.meta_only || 'both' }}" "${{ inputs.fb_video }}") || { echo "::error::Facebook/Instagram upload failed"; fail=1; }
           fi
-          if [ -n "$vid$meta" ]; then
+          if [ -n "$vid" ] || [ "$meta" != "{}" -a -n "$meta" ]; then
             python3 tools/record.py "$spec" "$vid" "$meta"
             git config user.name "ampli-bot"; git config user.email "actions@users.noreply.github.com"
             git add posted.json && git commit -m "posted $id" && git push
