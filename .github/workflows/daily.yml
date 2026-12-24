@@ -1,9 +1,11 @@
 name: daily-video
 on:
-  # Daily schedule is OFF until Vikash says to start (new app version live).
-  # schedule:
-  #   - cron: "30 3 * * *"    # 09:00 IST, slot a
-  #   - cron: "30 13 * * *"   # 19:00 IST, slot b
+  # Started 25 Dec 2026 on Vikash's OK. Each run posts the next unposted content/videos/<IST date>-*.json.
+  schedule:
+    - cron: "30 3 * * *"    # 09:00 IST
+    - cron: "30 7 * * *"    # 13:00 IST
+    - cron: "30 12 * * *"   # 18:00 IST
+    - cron: "30 15 * * *"   # 21:00 IST
   workflow_dispatch:
     inputs:
       spec: {description: "content/videos/<id>.json to make now", required: false}
