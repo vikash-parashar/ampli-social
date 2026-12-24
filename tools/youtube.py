@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
 """Upload work/<id>/final.mp4 to YouTube (Shorts if 9x16). Stdlib only.
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Usage: youtube.py <spec> <work>"""
-import json, os, sys, urllib.request, urllib.parse
+import json, os, sys, urllib.request, urllib.parse, urllib.error
 
 def token():
-    d = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
-    return json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))["access_token"]
+    e = {k: os.environ[k].strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")}
+    d = urllib.parse.urlencode({"client_id": e["YT_CLIENT_ID"], "client_secret": e["YT_CLIENT_SECRET"],
+        "refresh_token": e["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+    try:
+        return json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))["access_token"]
+    except urllib.error.HTTPError as x:  # Google's error body names the problem, never the secret
+        sys.stderr.write(f"youtube token refresh failed {x.code}: {x.read().decode()[:300]}\n"
+            f"(client_id len {len(e['YT_CLIENT_ID'])} ends .apps.googleusercontent.com: {e['YT_CLIENT_ID'].endswith('.apps.googleusercontent.com')}, "
+            f"secret len {len(e['YT_CLIENT_SECRET'])} starts GOCSPX: {e['YT_CLIENT_SECRET'].startswith('GOCSPX')}, "
+            f"refresh len {len(e['YT_REFRESH_TOKEN'])} starts 1//: {e['YT_REFRESH_TOKEN'].startswith('1//')})\n")
+        raise SystemExit(1)
 
 def main(spec_path, work):
     spec = json.load(open(spec_path)); prod = json.load(open("products.json"))[spec["product"]]

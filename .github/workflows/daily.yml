@@ -62,13 +62,17 @@ jobs:
         name: upload youtube + facebook + instagram
         run: |
           spec="${{ steps.pick.outputs.spec }}"; id=$(basename $spec .json)
-          vid=""; meta=""
+          vid=""; meta=""; fail=0
           if [ -n "$YT_REFRESH_TOKEN" ] && [ "${{ github.event_name == 'schedule' || inputs.upload }}" = "true" ]; then
-            vid=$(python3 tools/youtube.py "$spec" "work/$id")
+            vid=$(python3 tools/youtube.py "$spec" "work/$id") || { echo "::error::YouTube upload failed"; fail=1; }
           fi
           if [ -n "$META_PAGE_TOKEN" ] && [ "${{ github.event_name == 'schedule' || inputs.meta }}" = "true" ]; then
-            meta=$(python3 tools/meta.py "$spec" "work/$id" both)
+            meta=$(python3 tools/meta.py "$spec" "work/$id" both) || { echo "::error::Facebook/Instagram upload failed"; fail=1; }
           fi
-          python3 tools/record.py "$spec" "$vid" "$meta"
-          git config user.name "ampli-bot"; git config user.email "actions@users.noreply.github.com"
-          git add posted.json && git commit -m "posted $id" && git push
+          if [ -n "$vid$meta" ]; then
+            python3 tools/record.py "$spec" "$vid" "$meta"
+            git config user.name "ampli-bot"; git config user.email "actions@users.noreply.github.com"
+            git add posted.json && git commit -m "posted $id" && git push
+          fi
+          echo "result yt=$vid meta=$meta"
+          exit $fail
