@@ -1,0 +1,65 @@
+name: daily-video
+on:
+  schedule:
+    - cron: "30 3 * * *"    # 09:00 IST, slot a
+    - cron: "30 13 * * *"   # 19:00 IST, slot b
+  workflow_dispatch:
+    inputs:
+      spec: {description: "content/videos/<id>.json to make now", required: false}
+      upload: {description: "upload to YouTube", type: boolean, default: true}
+permissions:
+  contents: write
+concurrency: daily-video
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: pick spec
+        id: pick
+        run: |
+          if [ -n "${{ inputs.spec }}" ]; then echo "spec=${{ inputs.spec }}" >> $GITHUB_OUTPUT; exit 0; fi
+          slot=a; [ "$(date -u +%H)" -ge 12 ] && slot=b
+          echo "spec=$(python3 tools/pick.py $slot)" >> $GITHUB_OUTPUT
+      - if: steps.pick.outputs.spec == ''
+        run: echo "nothing scheduled for this slot"
+      - if: steps.pick.outputs.spec != ''
+        uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - if: steps.pick.outputs.spec != ''
+        uses: actions/cache@v4
+        with:
+          path: |
+            models
+            ~/.cache/ms-playwright
+          key: tools-v1
+      - if: steps.pick.outputs.spec != ''
+        name: install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+          pip install -q kokoro-onnx soundfile numpy
+          npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+          mkdir -p models
+          [ -f models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sSL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - if: steps.pick.outputs.spec != ''
+        name: render
+        run: bash tools/make.sh "${{ steps.pick.outputs.spec }}"
+      - if: steps.pick.outputs.spec != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: work/*/final.mp4
+      - if: steps.pick.outputs.spec != '' && (github.event_name == 'schedule' || inputs.upload) && env.YT_REFRESH_TOKEN != ''
+        name: upload youtube
+        run: |
+          spec="${{ steps.pick.outputs.spec }}"; id=$(basename $spec .json)
+          vid=$(python3 tools/youtube.py "$spec" "work/$id")
+          python3 tools/record.py "$spec" "$vid"
+          git config user.name "ampli-bot"; git config user.email "actions@users.noreply.github.com"
+          git add posted.json && git commit -m "posted $id" && git push
