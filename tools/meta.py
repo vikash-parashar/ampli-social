@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Post work/<id>/final.mp4 as a Facebook Reel and an Instagram Reel. Stdlib only.
 Env: META_PAGE_TOKEN (Page access token of "Ampli Apps"). Usage: meta.py <spec> <work> [fb|ig|both] [fb_video_id]
-Instagram gets the video by URL from the Facebook copy (direct upload fails for IG), so fb runs first.
+Instagram gets its own re-encode (IG rejects some files Facebook accepts).
 Prints JSON {"fb": <video id>, "ig": <media id>}."""
-import json, os, sys, time, urllib.request, urllib.parse, urllib.error
+import json, os, sys, time, subprocess, urllib.request, urllib.parse, urllib.error
 
 V = "v27.0"
 PAGE_ID = "1536620762865221"      # Facebook Page "Ampli Apps"
@@ -51,9 +51,24 @@ def fb_source(vid):
         time.sleep(15)
     raise SystemExit("facebook video has no source url yet")
 
-def ig_reel(video_url, text):
-    cid = call("POST", f"{G}/{IG_USER}/media", {"media_type": "REELS", "video_url": video_url,
+def ig_safe(path):
+    """Re-encode to Instagram's Reels spec (H.264 high@4.1, <=8 Mbps, closed GOP, AAC 48 kHz stereo)."""
+    out = path.replace("final.mp4", "ig.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
+        "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "medium", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M",
+        "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-flags", "+cgop", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
+        "-movflags", "+faststart", out], check=True)
+    subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration,bit_rate:stream=codec_name,profile,width,height,pix_fmt,sample_rate",
+        "-of", "compact", out], stdout=sys.stderr)
+    return out
+
+def ig_reel(path, text):
+    path = ig_safe(path); size = os.path.getsize(path)
+    cid = call("POST", f"{G}/{IG_USER}/media", {"media_type": "REELS", "upload_type": "resumable",
              "caption": text, "share_to_feed": "true"})["id"]
+    with open(path, "rb") as f:
+        call("POST", f"https://rupload.facebook.com/ig-api-upload/{V}/{cid}", data=f.read(),
+             headers={"offset": "0", "file_size": str(size)})
     for _ in range(60):  # wait up to ~10 min for processing
         st = call("GET", f"{G}/{cid}", {"fields": "status_code,status"})
         if st.get("status_code") == "FINISHED": break
@@ -65,7 +80,7 @@ def main(spec_path, work, which="both", fb_vid=""):
     spec = json.load(open(spec_path)); path = f"{work}/final.mp4"; text = caption(spec); out = {}; ok = True
     try:
         if which in ("fb", "both"): fb_vid = out["fb"] = fb_reel(path, text)
-        if which in ("ig", "both"): out["ig"] = ig_reel(fb_source(fb_vid), text)
+        if which in ("ig", "both"): out["ig"] = ig_reel(path, text)
     except SystemExit as e:
         sys.stderr.write(f"{e}\n"); ok = False
     print(json.dumps(out)); return ok
