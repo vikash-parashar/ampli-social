@@ -1,8 +1,9 @@
 name: daily-video
 on:
-  schedule:
-    - cron: "30 3 * * *"    # 09:00 IST, slot a
-    - cron: "30 13 * * *"   # 19:00 IST, slot b
+  # Daily schedule is OFF until Vikash says to start (new app version live).
+  # schedule:
+  #   - cron: "30 3 * * *"    # 09:00 IST, slot a
+  #   - cron: "30 13 * * *"   # 19:00 IST, slot b
   workflow_dispatch:
     inputs:
       spec: {description: "content/videos/<id>.json to make now", required: false}

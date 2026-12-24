@@ -1,0 +1,10 @@
+{"id":"test-dnd-1","product":"dnd","music":"pulse",
+ "title":"Can you survive one minute? 💀 #shorts",
+ "caption":"Traps everywhere. One wrong jump and it's over. How long can you last in Do Not Die?",
+ "shots":[
+  {"vo":"One wrong jump, and it's over.","objs":[["T","One wrong<br>jump...",{"size":190,"y":-60}],["S","and it's over",{"y":200}]]},
+  {"vo":"Traps hide everywhere.","objs":[["WIDE","dnd/play1"]],"l1":"Do Not Die","l2":"Traps *everywhere.*"},
+  {"vo":"Every run is a new fight to stay alive.","objs":[["WIDE","dnd/play2",{"y":-180}],["WIDE","dnd/pit",{"y":330,"rev":[0.35,0.3,1.06]}]],"l1":"Every run","l2":"*Survive.*"},
+  {"vo":"How long can you last?","objs":[["WIDE","dnd/title"]],"l1":"Your challenge","l2":"How *long?*"}
+ ],
+ "end_vo":"Do Not Die. Free on Google Play. A product by Ampli."}
