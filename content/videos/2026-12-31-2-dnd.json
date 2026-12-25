@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-31-2-dnd",
+ "product": "dnd",
+ "title": "Last challenge of the year 🎆 survive this #shorts",
+ "caption": "End the year with one more run. Do Not Die, free on Google Play.",
+ "shots": [
+  {
+   "vo": "Last challenge of the year.",
+   "objs": [
+    [
+     "T",
+     "Last run<br>of 2026 🎆",
+     {
+      "size": 150,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "dnd/title",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Can you make it past the first pit?",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/pit"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -200,
+    60,
+    -320
+   ],
+   "l1": "First pit",
+   "l2": "*Past it?*"
+  },
+  {
+   "vo": "Most runs end in a second.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play1"
+    ]
+   ],
+   "fx": "punch",
+   "tr": "hit",
+   "l1": "One second",
+   "l2": "*Gone*"
+  },
+  {
+   "vo": "Start the new year with a win.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play2"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "New year",
+   "l2": "*Win it*"
+  }
+ ],
+ "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+}

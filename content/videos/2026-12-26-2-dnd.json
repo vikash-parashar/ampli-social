@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-26-2-dnd",
+ "product": "dnd",
+ "title": "Meet Zuno, a tiny alien far from home 👽 #shorts",
+ "caption": "Zuno set off from planet Veyra in his ship Kirni. Now he has to find the long way home. Do Not Die, free on Google Play.",
+ "shots": [
+  {
+   "vo": "Meet Zuno. He's a long way from home.",
+   "objs": [
+    [
+     "T",
+     "Meet<br>Zuno 👽",
+     {
+      "size": 180,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "dnd/story",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "His trip from planet Veyra went wrong.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/story"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -60,
+    0,
+    -300
+   ],
+   "l1": "The story",
+   "l2": "Far from *home*"
+  },
+  {
+   "vo": "Now every step back is a trap.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play2"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "The way back",
+   "l2": "Full of *traps*"
+  },
+  {
+   "vo": "Can you get him home?",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/title"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "Do Not Die",
+   "l2": "Get him *home*"
+  }
+ ],
+ "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+}

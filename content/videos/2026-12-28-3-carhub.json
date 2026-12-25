@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-28-3-carhub",
+ "product": "carhub",
+ "title": "Know your trip cost before you leave 💸 #shorts",
+ "caption": "Tolls and fuel added up before you start. Ampli Car Hub, coming soon on Google Play.",
+ "shots": [
+  {
+   "vo": "How much will this trip cost?",
+   "objs": [
+    [
+     "T",
+     "Trip cost?<br>💸",
+     {
+      "size": 170,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/trip-cost",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Car Hub adds up the tolls.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/trip-cost"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -380,
+    -90,
+    -300
+   ],
+   "l1": "Tolls",
+   "l2": "*Added up*"
+  },
+  {
+   "vo": "And the fuel, before you start.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/trip-cost"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -200,
+    -90,
+    -300
+   ],
+   "l1": "Fuel",
+   "l2": "*Estimated*"
+  },
+  {
+   "vo": "No surprises on the road.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/navigation"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Coming soon",
+   "l2": "*Car Hub*"
+  }
+ ],
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

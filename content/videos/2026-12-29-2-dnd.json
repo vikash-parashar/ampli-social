@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-29-2-dnd",
+ "product": "dnd",
+ "title": "How many deaths for level 1? 💀 #shorts",
+ "caption": "Level 1 looks easy. Count your deaths and tell us in the comments. Do Not Die, free on Google Play.",
+ "shots": [
+  {
+   "vo": "Level one. How hard can it be?",
+   "objs": [
+    [
+     "T",
+     "Level 1<br>💀",
+     {
+      "size": 190,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "dnd/play1",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Grab the coins and reach home at the end.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play1"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -260,
+    -320
+   ],
+   "l1": "The goal",
+   "l2": "Reach *home*"
+  },
+  {
+   "vo": "Sounds easy, until the pit.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/pit"
+    ]
+   ],
+   "fx": "punch",
+   "tr": "hit",
+   "l1": "The pit",
+   "l2": "*Gotcha*"
+  },
+  {
+   "vo": "Count your deaths, and tell us.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/title"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Your score",
+   "l2": "*Comment*"
+  }
+ ],
+ "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+}

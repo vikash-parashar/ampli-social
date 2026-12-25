@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-31-1-mp3",
+ "product": "mp3",
+ "title": "DJ mode on your phone 🎛️ New Year party ready #shorts",
+ "caption": "Mix two or three songs like a DJ with jog wheels, EQ and crossfader. Ampli DJ Mode (Pro).",
+ "shots": [
+  {
+   "vo": "New Year's party? You're the DJ tonight.",
+   "objs": [
+    [
+     "T",
+     "You're the<br>DJ 🎛️",
+     {
+      "size": 160,
+      "y": -700
+     }
+    ],
+    [
+     "PH",
+     "mp3/b433-dj",
+     {
+      "w": 600,
+      "y": 260
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Load two or three songs on the decks.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-dj"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -140,
+    -420
+   ],
+   "l1": "DJ Mode",
+   "l2": "*Two decks*"
+  },
+  {
+   "vo": "Mix them with EQ knobs and a crossfader.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-dj"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    280,
+    -430
+   ],
+   "l1": "Mix it",
+   "l2": "EQ · *crossfader*"
+  },
+  {
+   "vo": "All from the songs on your phone.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-home"
+    ]
+   ],
+   "fx": "push",
+   "l1": "Party",
+   "l2": "*Ready.*"
+  }
+ ],
+ "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+}

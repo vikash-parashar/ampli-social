@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-30-3-carhub",
+ "product": "carhub",
+ "title": "Your old car stereo, but smarter 🚗 #shorts",
+ "caption": "A new home screen for Android car stereos: speed, maps, music and calls. Ampli Car Hub, coming soon.",
+ "shots": [
+  {
+   "vo": "Your car stereo, but smarter.",
+   "objs": [
+    [
+     "T",
+     "Smarter<br>stereo",
+     {
+      "size": 170,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/home",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Speed and maps on one screen.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/home"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    100,
+    -170,
+    -300
+   ],
+   "l1": "Dashboard",
+   "l2": "*One screen*"
+  },
+  {
+   "vo": "Big buttons for music, calls and apps.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/home"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    310,
+    -300
+   ],
+   "l1": "Big buttons",
+   "l2": "*Easy reach*"
+  },
+  {
+   "vo": "Coming soon on Google Play.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/navigation"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "Car Hub",
+   "l2": "*Soon*"
+  }
+ ],
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

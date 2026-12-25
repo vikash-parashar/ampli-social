@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-27-3-carhub",
+ "product": "carhub",
+ "title": "Every car control in one tap 🚗 #shorts",
+ "caption": "Bluetooth, Wi-Fi, brightness and volume in one quick panel on your car stereo. Ampli Car Hub, coming soon.",
+ "shots": [
+  {
+   "vo": "Digging through menus while driving?",
+   "objs": [
+    [
+     "T",
+     "One tap<br>controls",
+     {
+      "size": 160,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/quick-controls",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Bluetooth, Wi-Fi and hotspot, right here.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/quick-controls"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -250,
+    -120,
+    -300
+   ],
+   "l1": "Quick controls",
+   "l2": "*One tap*"
+  },
+  {
+   "vo": "Brightness and volume too.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/quick-controls"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -250,
+    80,
+    -300
+   ],
+   "l1": "Screen",
+   "l2": "And *sound*"
+  },
+  {
+   "vo": "Less fiddling, more driving.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/home"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Coming soon",
+   "l2": "*Car Hub*"
+  }
+ ],
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

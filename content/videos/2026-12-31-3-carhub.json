@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-31-3-carhub",
+ "product": "carhub",
+ "title": "New Year road trip? Plan it right 🎆 #shorts",
+ "caption": "Directions, trip cost and music in one place. Ampli Car Hub, coming soon on Google Play.",
+ "shots": [
+  {
+   "vo": "New Year's road trip?",
+   "objs": [
+    [
+     "T",
+     "Road trip<br>🎆",
+     {
+      "size": 180,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/navigation",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Turn by turn directions, big and clear.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/navigation"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -300,
+    -140,
+    -300
+   ],
+   "l1": "Directions",
+   "l2": "*Big & clear*"
+  },
+  {
+   "vo": "Trip cost ready before you leave.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/trip-cost"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -200,
+    -90,
+    -300
+   ],
+   "l1": "Trip cost",
+   "l2": "*Ready*"
+  },
+  {
+   "vo": "Drive safe this New Year.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/home"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Drive",
+   "l2": "*Safe*"
+  }
+ ],
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

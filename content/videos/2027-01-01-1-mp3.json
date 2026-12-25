@@ -1,0 +1,76 @@
+{
+ "id": "2027-01-01-1-mp3",
+ "product": "mp3",
+ "title": "Move your songs from laptop to phone, no cable 💻 #shorts",
+ "caption": "Open an address on your laptop on the same Wi-Fi and drag your music in. Back up your favourites too. Ampli MP3 Player.",
+ "shots": [
+  {
+   "vo": "Still looking for a cable to move songs?",
+   "objs": [
+    [
+     "T",
+     "No cable?<br>No problem",
+     {
+      "size": 150,
+      "y": -700
+     }
+    ],
+    [
+     "PH",
+     "mp3/b433-backup",
+     {
+      "w": 600,
+      "y": 260
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Open an address on your laptop, on the same Wi-Fi.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-backup"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    330,
+    -430
+   ],
+   "l1": "Wi-Fi transfer",
+   "l2": "*No cable*"
+  },
+  {
+   "vo": "Drag your songs in, and they land in Ampli.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-backup"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Drag",
+   "l2": "*and drop*"
+  },
+  {
+   "vo": "Back up your favourites and settings too.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-backup"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -280,
+    -430
+   ],
+   "l1": "Backup",
+   "l2": "Keep *everything*"
+  }
+ ],
+ "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+}

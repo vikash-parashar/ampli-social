@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-26-1-mp3",
+ "product": "mp3",
+ "title": "Sing along, word by word 🎤 #shorts",
+ "caption": "Lyrics roll with the song, line by line, right on the player. Ampli, the offline music player for your own songs.",
+ "shots": [
+  {
+   "vo": "Never miss a word again.",
+   "objs": [
+    [
+     "T",
+     "Never miss<br>a word 🎤",
+     {
+      "size": 150,
+      "y": -700
+     }
+    ],
+    [
+     "PH",
+     "mp3/b433-np",
+     {
+      "w": 600,
+      "y": 260
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Tap lyrics, and the words roll with the song.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-lyrics"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -330,
+    -450
+   ],
+   "l1": "Lyrics",
+   "l2": "Line by *line*"
+  },
+  {
+   "vo": "The line you are on lights up, so you can sing along.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-lyrics"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -180,
+    -500
+   ],
+   "l1": "Sing along",
+   "l2": "*Right now*"
+  },
+  {
+   "vo": "All on the songs already on your phone.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-np"
+    ]
+   ],
+   "fx": "push",
+   "l1": "Your own music",
+   "l2": "*Offline.*"
+  }
+ ],
+ "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+}

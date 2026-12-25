@@ -1,10 +1,75 @@
-{"id":"2026-12-25-3-carhub","product":"carhub",
- "title":"Your car stereo is about to get smarter 🚗 #shorts",
- "caption":"Ampli Car Hub: maps, music, calls and voice control on your Android car stereo, in Hindi and English. Coming soon.",
- "shots":[
-  {"vo":"Your car stereo is about to get a lot smarter.","objs":[["T","Smart car<br>stereo 🚗",{"size":170,"y":-560}],["WIDE","carhub/home",{"y":170}]]},
-  {"vo":"Turn by turn directions, right on the big screen.","objs":[["WIDE","carhub/navigation"]],"fx":"focus","focus":[-250,-110,-300],"l1":"Navigation","l2":"*Big screen* maps"},
-  {"vo":"Know the trip cost, tolls and fuel, before you drive.","objs":[["WIDE","carhub/trip-cost"]],"fx":"focus","focus":[-150,-40,-300],"l1":"Trip cost","l2":"Tolls + *fuel*"},
-  {"vo":"If it senses a crash, it gets ready to alert your family.","objs":[["WIDE","carhub/crash-alert"]],"fx":"punch","l1":"Crash alert","l2":"*Family* first"}
+{
+ "id": "2026-12-25-3-carhub",
+ "product": "carhub",
+ "title": "Your car stereo is about to get smarter 🚗 #shorts",
+ "caption": "Ampli Car Hub: maps, music, calls and voice control on your Android car stereo, in Hindi and English. Coming soon.",
+ "shots": [
+  {
+   "vo": "Your car stereo is about to get a lot smarter.",
+   "objs": [
+    [
+     "T",
+     "Smart car<br>stereo 🚗",
+     {
+      "size": 170,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/home",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Turn by turn directions, right on the big screen.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/navigation"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -250,
+    -110,
+    -300
+   ],
+   "l1": "Navigation",
+   "l2": "*Big screen* maps"
+  },
+  {
+   "vo": "Know the trip cost, tolls and fuel, before you drive.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/trip-cost"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -150,
+    -40,
+    -300
+   ],
+   "l1": "Trip cost",
+   "l2": "Tolls + *fuel*"
+  },
+  {
+   "vo": "If it senses a crash, it gets ready to alert your family.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/crash-alert"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "Crash alert",
+   "l2": "*Family* first"
+  }
  ],
- "end_vo":"Ampli Car Hub. Coming soon on Google Play. A product by Ampli."}
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

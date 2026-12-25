@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-30-1-mp3",
+ "product": "mp3",
+ "title": "Car mode: big buttons, eyes on the road 🚗 #shorts",
+ "caption": "Ampli's car mode gives you huge buttons and swipe to change songs, so your eyes stay on the road.",
+ "shots": [
+  {
+   "vo": "Changing songs while driving? Stop squinting.",
+   "objs": [
+    [
+     "T",
+     "Driving? 🚗",
+     {
+      "size": 170,
+      "y": -700
+     }
+    ],
+    [
+     "PH",
+     "mp3/b433-carmode",
+     {
+      "w": 600,
+      "y": 260
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Car mode gives you huge buttons you can hit without looking.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-carmode"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    210,
+    -420
+   ],
+   "l1": "Car mode",
+   "l2": "*Huge* buttons"
+  },
+  {
+   "vo": "It can even open by itself when your phone connects to the car.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-car-settings"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -260,
+    -430
+   ],
+   "l1": "Auto start",
+   "l2": "On *Bluetooth*"
+  },
+  {
+   "vo": "Your music, safer on the road.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-carmode"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Eyes on",
+   "l2": "The *road*"
+  }
+ ],
+ "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+}

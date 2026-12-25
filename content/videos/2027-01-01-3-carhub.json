@@ -1,0 +1,70 @@
+{
+ "id": "2027-01-01-3-carhub",
+ "product": "carhub",
+ "title": "2027: your car joins the conversation 🗣️ #shorts",
+ "caption": "Voice-first car stereo home screen in Hindi and English. Ampli Car Hub, coming soon.",
+ "shots": [
+  {
+   "vo": "This year, your car talks back.",
+   "objs": [
+    [
+     "T",
+     "Your car<br>talks back",
+     {
+      "size": 150,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/home",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Say Hey Ampli for maps, music or calls.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/home"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -410,
+    265,
+    -300
+   ],
+   "l1": "Hey Ampli",
+   "l2": "*Just ask*"
+  },
+  {
+   "vo": "Quick controls are one tap away.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/quick-controls"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Controls",
+   "l2": "*One tap*"
+  },
+  {
+   "vo": "Ampli Car Hub, coming soon.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/navigation"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "Coming",
+   "l2": "*2027*"
+  }
+ ],
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

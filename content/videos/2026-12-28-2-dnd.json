@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-28-2-dnd",
+ "product": "dnd",
+ "title": "Today's daily challenge 🎯 can you clear it? #shorts",
+ "caption": "A new daily challenge in Do Not Die. One run, every trap. Comment how many deaths it took you.",
+ "shots": [
+  {
+   "vo": "New daily challenge. Can you clear it?",
+   "objs": [
+    [
+     "T",
+     "Daily<br>challenge 🎯",
+     {
+      "size": 160,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "dnd/title",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "One run. Every trap.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play2"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    100,
+    60,
+    -320
+   ],
+   "l1": "One run",
+   "l2": "Every *trap*"
+  },
+  {
+   "vo": "Comment how many deaths it took you.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/pit"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Comment",
+   "l2": "Your *deaths*"
+  },
+  {
+   "vo": "Free on Google Play.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/title"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "Do Not Die",
+   "l2": "*Play now*"
+  }
+ ],
+ "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+}

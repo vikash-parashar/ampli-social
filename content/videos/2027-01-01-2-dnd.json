@@ -1,0 +1,70 @@
+{
+ "id": "2027-01-01-2-dnd",
+ "product": "dnd",
+ "title": "New year, new run. Don't die 🎉 #shorts",
+ "caption": "New year, same traps. Do Not Die, free on Google Play.",
+ "shots": [
+  {
+   "vo": "New year. Same traps.",
+   "objs": [
+    [
+     "T",
+     "New year.<br>Same traps.",
+     {
+      "size": 140,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "dnd/play2",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Zuno still needs to get home.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/story"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -60,
+    0,
+    -300
+   ],
+   "l1": "Zuno",
+   "l2": "Still *lost*"
+  },
+  {
+   "vo": "Watch every step.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play1"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Careful",
+   "l2": "*Every step*"
+  },
+  {
+   "vo": "Make this the year you beat it.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/title"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "2027",
+   "l2": "*Beat it*"
+  }
+ ],
+ "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+}

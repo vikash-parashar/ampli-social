@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-27-1-mp3",
+ "product": "mp3",
+ "title": "Turn your song into a WhatsApp status 🔥 #shorts",
+ "caption": "Pick the best 30 seconds of any song on your phone and make a status video in one tap. Ampli MP3 Player.",
+ "shots": [
+  {
+   "vo": "Your status, but with your favourite song.",
+   "objs": [
+    [
+     "T",
+     "Song<br>status 🔥",
+     {
+      "size": 170,
+      "y": -700
+     }
+    ],
+    [
+     "PH",
+     "mp3/b433-status",
+     {
+      "w": 600,
+      "y": 260
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Pick the best thirty seconds of any song.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-status2"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    350,
+    -420
+   ],
+   "l1": "Status maker",
+   "l2": "Pick *30 seconds*"
+  },
+  {
+   "vo": "Ampli makes the video for you, ready to share.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-status"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "One tap",
+   "l2": "Ready to *share*"
+  },
+  {
+   "vo": "Only share music you have the rights to.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-status2"
+    ]
+   ],
+   "fx": "still",
+   "l1": "Status video",
+   "l2": "From *your* songs"
+  }
+ ],
+ "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+}

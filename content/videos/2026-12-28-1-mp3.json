@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-28-1-mp3",
+ "product": "mp3",
+ "title": "Fall asleep to rain 🌧️ (made on your phone) #shorts",
+ "caption": "Rain, waves, fan and fire sounds made on your phone, plus a sleep timer that fades your music out. Works offline in Ampli.",
+ "shots": [
+  {
+   "vo": "Can't sleep? Try this.",
+   "objs": [
+    [
+     "T",
+     "Can't<br>sleep? 🌧️",
+     {
+      "size": 170,
+      "y": -700
+     }
+    ],
+    [
+     "PH",
+     "mp3/b433-sleep",
+     {
+      "w": 600,
+      "y": 260
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Mix rain, waves, a fan and fire. Made right on your phone.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-sleep"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -200,
+    -450
+   ],
+   "l1": "Sleep sounds",
+   "l2": "Rain · waves · *fire*"
+  },
+  {
+   "vo": "Set a timer, and the music fades out as you drift off.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-sleep"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    60,
+    -450
+   ],
+   "l1": "Sleep timer",
+   "l2": "Fades *out*"
+  },
+  {
+   "vo": "No internet needed.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-np"
+    ]
+   ],
+   "fx": "push",
+   "l1": "Works",
+   "l2": "*Offline.*"
+  }
+ ],
+ "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+}

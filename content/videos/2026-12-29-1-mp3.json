@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-29-1-mp3",
+ "product": "mp3",
+ "title": "Moving from Spotify? Bring your playlists 🎧 #shorts",
+ "caption": "Ampli rebuilds your Spotify, Amazon Music or YouTube Music playlists from the songs already on your phone. No login needed.",
+ "shots": [
+  {
+   "vo": "Switching music apps? Don't start from zero.",
+   "objs": [
+    [
+     "T",
+     "Don't start<br>from zero",
+     {
+      "size": 150,
+      "y": -700
+     }
+    ],
+    [
+     "PH",
+     "mp3/b433-import",
+     {
+      "w": 600,
+      "y": 260
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Bring playlists from Spotify, Amazon Music or YouTube Music.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-import"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    -280,
+    -430
+   ],
+   "l1": "Bring playlists",
+   "l2": "From *other apps*"
+  },
+  {
+   "vo": "Use a data file, a list, or even screenshots.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-import"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    0,
+    120,
+    -430
+   ],
+   "l1": "Any way",
+   "l2": "File · list · *screenshot*"
+  },
+  {
+   "vo": "Ampli rebuilds them from the songs on your phone. No login.",
+   "objs": [
+    [
+     "PH",
+     "mp3/b433-np"
+    ]
+   ],
+   "fx": "push",
+   "l1": "No login",
+   "l2": "*Your* songs"
+  }
+ ],
+ "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+}

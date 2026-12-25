@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-27-2-dnd",
+ "product": "dnd",
+ "title": "This game does not want you to win 😤 #shorts",
+ "caption": "Fake floors, hidden pits, one-hit deaths. Do Not Die is a trap platformer that plays dirty. Free on Google Play.",
+ "shots": [
+  {
+   "vo": "This game does not want you to win.",
+   "objs": [
+    [
+     "T",
+     "It wants<br>you to lose",
+     {
+      "size": 150,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "dnd/play1",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "The floor looks safe. It isn't.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play1"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -150,
+    100,
+    -320
+   ],
+   "l1": "Looks safe",
+   "l2": "It *isn't*"
+  },
+  {
+   "vo": "Down you go.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/pit"
+    ]
+   ],
+   "fx": "punch",
+   "tr": "hit",
+   "l1": "Death",
+   "l2": "*Number one*"
+  },
+  {
+   "vo": "Try again. And again.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/title"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "One more",
+   "l2": "*Try*"
+  }
+ ],
+ "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+}

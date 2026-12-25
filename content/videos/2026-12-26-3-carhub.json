@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-26-3-carhub",
+ "product": "carhub",
+ "title": "Talk to your car in Hindi 🗣️ #shorts",
+ "caption": "Ampli Car Hub is a voice-first home screen for Android car stereos. Say Hey Ampli. Coming soon on Google Play.",
+ "shots": [
+  {
+   "vo": "What if your car stereo understood Hindi?",
+   "objs": [
+    [
+     "T",
+     "Hey<br>Ampli 🗣️",
+     {
+      "size": 170,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/home",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Just say Hey Ampli, and ask.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/home"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -410,
+    265,
+    -300
+   ],
+   "l1": "Voice first",
+   "l2": "*Hey Ampli*"
+  },
+  {
+   "vo": "Maps, music and calls, without reaching for buttons.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/navigation"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Hands free",
+   "l2": "Maps · *music*"
+  },
+  {
+   "vo": "Built for Indian roads.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/home"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "Coming soon",
+   "l2": "*Car Hub*"
+  }
+ ],
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

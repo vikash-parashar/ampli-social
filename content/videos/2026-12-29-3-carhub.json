@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-29-3-carhub",
+ "product": "carhub",
+ "title": "If something happens on the road 🚨 #shorts",
+ "caption": "Car Hub watches for a possible crash and gets ready to alert your family, with a countdown you can cancel. Coming soon.",
+ "shots": [
+  {
+   "vo": "If something happens on the road, who will know?",
+   "objs": [
+    [
+     "T",
+     "Who will<br>know? 🚨",
+     {
+      "size": 160,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "carhub/crash-alert",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Car Hub watches for a possible crash.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/crash-alert"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    -300,
+    0,
+    -300
+   ],
+   "l1": "Crash alert",
+   "l2": "*Countdown*"
+  },
+  {
+   "vo": "If you're fine, tap I'm okay.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/crash-alert"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    290,
+    -40,
+    -300
+   ],
+   "l1": "I'm okay",
+   "l2": "*Cancel it*"
+  },
+  {
+   "vo": "If not, it gets ready to message your family.",
+   "objs": [
+    [
+     "WIDE",
+     "carhub/crash-alert"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Family",
+   "l2": "*First*"
+  }
+ ],
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+}

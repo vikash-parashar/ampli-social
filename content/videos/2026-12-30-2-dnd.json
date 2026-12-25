@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-30-2-dnd",
+ "product": "dnd",
+ "title": "Tiny alien. Huge traps. 👽 #shorts",
+ "caption": "Help Zuno survive spikes, pits and fake floors on the long way home. Do Not Die, free on Google Play.",
+ "shots": [
+  {
+   "vo": "Tiny alien. Huge traps.",
+   "objs": [
+    [
+     "T",
+     "Tiny alien.<br>Huge traps.",
+     {
+      "size": 140,
+      "y": -560
+     }
+    ],
+    [
+     "WIDE",
+     "dnd/play2",
+     {
+      "y": 170
+     }
+    ]
+   ]
+  },
+  {
+   "vo": "Every room hides something new.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play2"
+    ]
+   ],
+   "fx": "focus",
+   "focus": [
+    180,
+    0,
+    -320
+   ],
+   "l1": "Every room",
+   "l2": "*Something new*"
+  },
+  {
+   "vo": "Learn the traps. Then beat them.",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/play1"
+    ]
+   ],
+   "fx": "drift",
+   "l1": "Learn",
+   "l2": "*Then beat it*"
+  },
+  {
+   "vo": "How far can you get?",
+   "objs": [
+    [
+     "WIDE",
+     "dnd/title"
+    ]
+   ],
+   "fx": "punch",
+   "l1": "Do Not Die",
+   "l2": "How *far?*"
+  }
+ ],
+ "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+}
