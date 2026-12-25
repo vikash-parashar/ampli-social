@@ -5,8 +5,11 @@ spec=$1; id=$(basename "$spec" .json); work=work/$id; mkdir -p "$work/audio"
 python3 tools/tts.py "$spec" "$work"
 node tools/gen.js "$spec" "$work"
 read dur cuts < <(python3 -c "import json;p=json.load(open('$work/plan.json'));print(p['dur'],','.join(map(str,p['cuts'])))")
-flavor=$(python3 -c "import json;print(json.load(open('$spec')).get('music','pulse'))")
-seed=$(python3 -c "import zlib;print(zlib.crc32(b'$id')%1000)")
-python3 tools/score.py "$work" --cuts "$cuts" --dur "$dur" --flavor "$flavor" --key A --bpm 112 --seed "$seed"
+# every video gets its own track: flavour, key and tempo come from the spec or from its id
+read flavor key bpm seed < <(python3 -c "
+import json,zlib;s=json.load(open('$spec'));h=zlib.crc32(b'$id')
+F=['pulse','drive','epic','hope','dark','tender'];K=['A','C','D','E','F','G','B']
+print(s.get('music',F[h%6]),s.get('key',K[(h//7)%7]),s.get('bpm',[96,104,112,120,128][(h//49)%5]),h%1000)")
+python3 tools/score.py "$work" --cuts "$cuts" --dur "$dur" --flavor "$flavor" --key "$key" --bpm "$bpm" --seed "$seed"
 node tools/render.js "$work"
 python3 tools/mix.py "$work"
