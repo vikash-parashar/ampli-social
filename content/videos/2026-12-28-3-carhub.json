@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "इस सफ़र का ख़र्च कितना होगा?"
   },
   {
    "vo": "Car Hub adds up the tolls.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Tolls",
-   "l2": "*Added up*"
+   "l2": "*Added up*",
+   "vo_hi": "कार हब टोल जोड़ देता है।"
   },
   {
    "vo": "And the fuel, before you start.",
@@ -56,7 +58,8 @@
     -300
    ],
    "l1": "Fuel",
-   "l2": "*Estimated*"
+   "l2": "*Estimated*",
+   "vo_hi": "और पेट्रोल भी, निकलने से पहले।"
   },
   {
    "vo": "No surprises on the road.",
@@ -68,8 +71,11 @@
    ],
    "fx": "drift",
    "l1": "Coming soon",
-   "l2": "*Car Hub*"
+   "l2": "*Car Hub*",
+   "vo_hi": "सड़क पर कोई सरप्राइज़ नहीं।"
   }
  ],
- "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली कार हब। जल्द ही गूगल प्ले पर।"
 }

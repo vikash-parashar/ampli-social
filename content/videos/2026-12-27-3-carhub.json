@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "गाड़ी चलाते हुए मेन्यू में उलझते हैं?"
   },
   {
    "vo": "Bluetooth, Wi-Fi and hotspot, right here.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Quick controls",
-   "l2": "*One tap*"
+   "l2": "*One tap*",
+   "vo_hi": "ब्लूटूथ, वाई-फ़ाई और हॉटस्पॉट, सब यहीं।"
   },
   {
    "vo": "Brightness and volume too.",
@@ -56,7 +58,8 @@
     -300
    ],
    "l1": "Screen",
-   "l2": "And *sound*"
+   "l2": "And *sound*",
+   "vo_hi": "ब्राइटनेस और वॉल्यूम भी।"
   },
   {
    "vo": "Less fiddling, more driving.",
@@ -68,8 +71,11 @@
    ],
    "fx": "drift",
    "l1": "Coming soon",
-   "l2": "*Car Hub*"
+   "l2": "*Car Hub*",
+   "vo_hi": "कम उलझन, ज़्यादा ड्राइविंग।"
   }
  ],
- "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली कार हब। जल्द ही गूगल प्ले पर।"
 }

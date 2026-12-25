@@ -23,7 +23,8 @@
       "y": 260
      }
     ]
-   ]
+   ],
+   "vo_hi": "नए साल की पार्टी? आज रात डीजे आप हैं।"
   },
   {
    "vo": "Load two or three songs on the decks.",
@@ -40,7 +41,8 @@
     -420
    ],
    "l1": "DJ Mode",
-   "l2": "*Two decks*"
+   "l2": "*Two decks*",
+   "vo_hi": "डेक पर दो या तीन गाने लोड कीजिए।"
   },
   {
    "vo": "Mix them with EQ knobs and a crossfader.",
@@ -57,7 +59,8 @@
     -430
    ],
    "l1": "Mix it",
-   "l2": "EQ · *crossfader*"
+   "l2": "EQ · *crossfader*",
+   "vo_hi": "ई क्यू नॉब और क्रॉसफ़ेडर से उन्हें मिक्स कीजिए।"
   },
   {
    "vo": "All from the songs on your phone.",
@@ -69,8 +72,11 @@
    ],
    "fx": "push",
    "l1": "Party",
-   "l2": "*Ready.*"
+   "l2": "*Ready.*",
+   "vo_hi": "सब कुछ आपके फ़ोन के गानों से।"
   }
  ],
- "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+ "end_vo": "Ampli. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली। गूगल प्ले पर फ्री।"
 }

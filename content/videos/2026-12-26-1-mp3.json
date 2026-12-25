@@ -23,7 +23,8 @@
       "y": 260
      }
     ]
-   ]
+   ],
+   "vo_hi": "अब कोई भी शब्द नहीं छूटेगा।"
   },
   {
    "vo": "Tap lyrics, and the words roll with the song.",
@@ -40,7 +41,8 @@
     -450
    ],
    "l1": "Lyrics",
-   "l2": "Line by *line*"
+   "l2": "Line by *line*",
+   "vo_hi": "लिरिक्स दबाइए, और गाने के बोल साथ-साथ चलेंगे।"
   },
   {
    "vo": "The line you are on lights up, so you can sing along.",
@@ -57,7 +59,8 @@
     -500
    ],
    "l1": "Sing along",
-   "l2": "*Right now*"
+   "l2": "*Right now*",
+   "vo_hi": "जो लाइन चल रही है वो चमकती है, तो आप साथ में गा सकते हैं।"
   },
   {
    "vo": "All on the songs already on your phone.",
@@ -69,8 +72,11 @@
    ],
    "fx": "push",
    "l1": "Your own music",
-   "l2": "*Offline.*"
+   "l2": "*Offline.*",
+   "vo_hi": "वो भी आपके फ़ोन में पहले से रखे गानों पर।"
   }
  ],
- "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+ "end_vo": "Ampli. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली। गूगल प्ले पर फ्री।"
 }

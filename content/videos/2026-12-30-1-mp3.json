@@ -23,7 +23,8 @@
       "y": 260
      }
     ]
-   ]
+   ],
+   "vo_hi": "गाड़ी चलाते हुए गाना बदलना मुश्किल है?"
   },
   {
    "vo": "Car mode gives you huge buttons you can hit without looking.",
@@ -40,7 +41,8 @@
     -420
    ],
    "l1": "Car mode",
-   "l2": "*Huge* buttons"
+   "l2": "*Huge* buttons",
+   "vo_hi": "कार मोड में बड़े-बड़े बटन हैं, बिना देखे दबा सकते हैं।"
   },
   {
    "vo": "It can even open by itself when your phone connects to the car.",
@@ -57,7 +59,8 @@
     -430
    ],
    "l1": "Auto start",
-   "l2": "On *Bluetooth*"
+   "l2": "On *Bluetooth*",
+   "vo_hi": "फ़ोन गाड़ी से जुड़ते ही ये अपने आप खुल भी सकता है।"
   },
   {
    "vo": "Your music, safer on the road.",
@@ -69,8 +72,11 @@
    ],
    "fx": "drift",
    "l1": "Eyes on",
-   "l2": "The *road*"
+   "l2": "The *road*",
+   "vo_hi": "आपका म्यूज़िक, सड़क पर ज़्यादा सुरक्षित।"
   }
  ],
- "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+ "end_vo": "Ampli. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली। गूगल प्ले पर फ्री।"
 }

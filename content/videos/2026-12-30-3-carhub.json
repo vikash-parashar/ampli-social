@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "आपका कार स्टीरियो, पर ज़्यादा स्मार्ट।"
   },
   {
    "vo": "Speed and maps on one screen.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Dashboard",
-   "l2": "*One screen*"
+   "l2": "*One screen*",
+   "vo_hi": "स्पीड और मैप एक ही स्क्रीन पर।"
   },
   {
    "vo": "Big buttons for music, calls and apps.",
@@ -56,7 +58,8 @@
     -300
    ],
    "l1": "Big buttons",
-   "l2": "*Easy reach*"
+   "l2": "*Easy reach*",
+   "vo_hi": "म्यूज़िक, कॉल और ऐप्स के लिए बड़े बटन।"
   },
   {
    "vo": "Coming soon on Google Play.",
@@ -68,8 +71,11 @@
    ],
    "fx": "punch",
    "l1": "Car Hub",
-   "l2": "*Soon*"
+   "l2": "*Soon*",
+   "vo_hi": "जल्द ही गूगल प्ले पर।"
   }
  ],
- "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली कार हब। जल्द ही गूगल प्ले पर।"
 }

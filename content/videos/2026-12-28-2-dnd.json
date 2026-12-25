@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "नया डेली चैलेंज। क्या आप पार कर पाएँगे?"
   },
   {
    "vo": "One run. Every trap.",
@@ -39,7 +40,8 @@
     -320
    ],
    "l1": "One run",
-   "l2": "Every *trap*"
+   "l2": "Every *trap*",
+   "vo_hi": "एक रन। हर जाल।"
   },
   {
    "vo": "Comment how many deaths it took you.",
@@ -51,7 +53,8 @@
    ],
    "fx": "drift",
    "l1": "Comment",
-   "l2": "Your *deaths*"
+   "l2": "Your *deaths*",
+   "vo_hi": "कमेंट में बताइए कितनी बार मरे।"
   },
   {
    "vo": "Free on Google Play.",
@@ -63,8 +66,11 @@
    ],
    "fx": "punch",
    "l1": "Do Not Die",
-   "l2": "*Play now*"
+   "l2": "*Play now*",
+   "vo_hi": "गूगल प्ले पर फ्री।"
   }
  ],
- "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+ "end_vo": "Do Not Die. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "डू नॉट डाई। गूगल प्ले पर फ्री।"
 }

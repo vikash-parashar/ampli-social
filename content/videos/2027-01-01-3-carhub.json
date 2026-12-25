@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "इस साल, आपकी कार जवाब देगी।"
   },
   {
    "vo": "Say Hey Ampli for maps, music or calls.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Hey Ampli",
-   "l2": "*Just ask*"
+   "l2": "*Just ask*",
+   "vo_hi": "मैप, म्यूज़िक या कॉल के लिए बोलिए, हे एम्पली।"
   },
   {
    "vo": "Quick controls are one tap away.",
@@ -51,7 +53,8 @@
    ],
    "fx": "drift",
    "l1": "Controls",
-   "l2": "*One tap*"
+   "l2": "*One tap*",
+   "vo_hi": "क्विक कंट्रोल्स एक टैप दूर।"
   },
   {
    "vo": "Ampli Car Hub, coming soon.",
@@ -63,8 +66,11 @@
    ],
    "fx": "punch",
    "l1": "Coming",
-   "l2": "*2027*"
+   "l2": "*2027*",
+   "vo_hi": "एम्पली कार हब, जल्द आ रहा है।"
   }
  ],
- "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली कार हब। जल्द ही गूगल प्ले पर।"
 }

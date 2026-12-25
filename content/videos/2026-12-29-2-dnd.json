@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "लेवल एक। कितना मुश्किल होगा?"
   },
   {
    "vo": "Grab the coins and reach home at the end.",
@@ -39,7 +40,8 @@
     -320
    ],
    "l1": "The goal",
-   "l2": "Reach *home*"
+   "l2": "Reach *home*",
+   "vo_hi": "सिक्के उठाइए और आख़िर में घर पहुँचिए।"
   },
   {
    "vo": "Sounds easy, until the pit.",
@@ -52,7 +54,8 @@
    "fx": "punch",
    "tr": "hit",
    "l1": "The pit",
-   "l2": "*Gotcha*"
+   "l2": "*Gotcha*",
+   "vo_hi": "आसान लगता है, जब तक गड्ढा न आए।"
   },
   {
    "vo": "Count your deaths, and tell us.",
@@ -64,8 +67,11 @@
    ],
    "fx": "drift",
    "l1": "Your score",
-   "l2": "*Comment*"
+   "l2": "*Comment*",
+   "vo_hi": "अपनी मौतें गिनिए, और हमें बताइए।"
   }
  ],
- "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+ "end_vo": "Do Not Die. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "डू नॉट डाई। गूगल प्ले पर फ्री।"
 }

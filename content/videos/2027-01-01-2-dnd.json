@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "नया साल। वही जाल।"
   },
   {
    "vo": "Zuno still needs to get home.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Zuno",
-   "l2": "Still *lost*"
+   "l2": "Still *lost*",
+   "vo_hi": "ज़ूनो को अब भी घर जाना है।"
   },
   {
    "vo": "Watch every step.",
@@ -51,7 +53,8 @@
    ],
    "fx": "drift",
    "l1": "Careful",
-   "l2": "*Every step*"
+   "l2": "*Every step*",
+   "vo_hi": "हर कदम संभलकर।"
   },
   {
    "vo": "Make this the year you beat it.",
@@ -63,8 +66,11 @@
    ],
    "fx": "punch",
    "l1": "2027",
-   "l2": "*Beat it*"
+   "l2": "*Beat it*",
+   "vo_hi": "इस साल इसे जीत ही लीजिए।"
   }
  ],
- "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+ "end_vo": "Do Not Die. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "डू नॉट डाई। गूगल प्ले पर फ्री।"
 }

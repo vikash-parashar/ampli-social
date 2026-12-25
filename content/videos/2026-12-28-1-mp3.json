@@ -23,7 +23,8 @@
       "y": 260
      }
     ]
-   ]
+   ],
+   "vo_hi": "नींद नहीं आ रही? ये आज़माइए।"
   },
   {
    "vo": "Mix rain, waves, a fan and fire. Made right on your phone.",
@@ -40,7 +41,8 @@
     -450
    ],
    "l1": "Sleep sounds",
-   "l2": "Rain · waves · *fire*"
+   "l2": "Rain · waves · *fire*",
+   "vo_hi": "बारिश, लहरें, पंखा और आग की आवाज़, सब आपके फ़ोन पर बनती हैं।"
   },
   {
    "vo": "Set a timer, and the music fades out as you drift off.",
@@ -57,7 +59,8 @@
     -450
    ],
    "l1": "Sleep timer",
-   "l2": "Fades *out*"
+   "l2": "Fades *out*",
+   "vo_hi": "टाइमर लगाइए, और नींद आते ही म्यूज़िक धीरे-धीरे बंद हो जाएगा।"
   },
   {
    "vo": "No internet needed.",
@@ -69,8 +72,11 @@
    ],
    "fx": "push",
    "l1": "Works",
-   "l2": "*Offline.*"
+   "l2": "*Offline.*",
+   "vo_hi": "इंटरनेट की ज़रूरत नहीं।"
   }
  ],
- "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+ "end_vo": "Ampli. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली। गूगल प्ले पर फ्री।"
 }

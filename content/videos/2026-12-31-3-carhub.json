@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "नए साल पर रोड ट्रिप?"
   },
   {
    "vo": "Turn by turn directions, big and clear.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Directions",
-   "l2": "*Big & clear*"
+   "l2": "*Big & clear*",
+   "vo_hi": "हर मोड़ की दिशा, बड़ी और साफ़।"
   },
   {
    "vo": "Trip cost ready before you leave.",
@@ -56,7 +58,8 @@
     -300
    ],
    "l1": "Trip cost",
-   "l2": "*Ready*"
+   "l2": "*Ready*",
+   "vo_hi": "सफ़र का ख़र्च निकलने से पहले तैयार।"
   },
   {
    "vo": "Drive safe this New Year.",
@@ -68,8 +71,11 @@
    ],
    "fx": "drift",
    "l1": "Drive",
-   "l2": "*Safe*"
+   "l2": "*Safe*",
+   "vo_hi": "इस नए साल, सुरक्षित चलाइए।"
   }
  ],
- "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली कार हब। जल्द ही गूगल प्ले पर।"
 }

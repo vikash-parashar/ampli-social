@@ -54,6 +54,13 @@ html,body{margin:0;background:#000}
 .txt3d{position:absolute;white-space:nowrap;line-height:1}
 .endcard{position:absolute;width:1080px;text-align:center}
 .pill{display:inline-block;margin-top:34px;padding:22px 46px;border-radius:999px;font:800 40px Inter}
+.badge{position:relative;display:inline-flex;align-items:center;gap:40px;margin-top:60px;padding:0 64px 0 58px;height:200px;border-radius:34px;background:#000;border:4px solid #A6A6A6;box-shadow:0 0 60px rgba(244,63,94,.45);overflow:hidden;text-align:left}
+.badge .tri{width:0;height:0;border-top:58px solid transparent;border-bottom:58px solid transparent;border-left:96px solid #F43F5E;filter:drop-shadow(0 0 14px #F43F5E99)}
+.badge b{display:block;color:#fff;font:700 84px Sora,Inter;line-height:1}.badge small{display:block;font:600 36px Inter;letter-spacing:.12em;margin-bottom:10px;color:#ddd}
+.badge .shine{position:absolute;top:0;bottom:0;left:-200px;width:180px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent)}
+.chip{display:inline-block;margin-top:36px;padding:16px 40px;border-radius:999px;background:#F43F5E;color:#fff;font:800 44px Inter;opacity:0}
+.tap{position:absolute;left:50%;top:0;width:0;height:0;opacity:0}.tap span{position:absolute;font-size:110px;left:-20px;top:-10px}
+.tap .rip{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border:5px solid #fff;border-radius:50%;opacity:0}
 .credit{margin-top:60px;font:500 38px Inter}
 .credit span{font-weight:800;display:inline-block;letter-spacing:.06em}
 .dot{position:absolute;border-radius:50%}
@@ -188,8 +195,9 @@ function build(obj, g) {
       <img src="${S.end.icon || 'a/mp3-icon.png'}" style="width:330px;border-radius:76px;box-shadow:${S.end.iconShadow}">
       <div style="font:${q(S.end.titleFont)};color:${S.end.titleColor};margin-top:46px">${S.end.title || 'Ampli MP3 Player'}</div>
       <div style="font:600 40px Inter;color:${S.end.subColor};margin-top:16px">${S.end.sub || 'Your music, no monthly fee.'}</div>
-      <div class="pill" style="background:${S.end.pillBg};color:${S.end.pillColor};${q(S.end.pillCss)}">${S.end.pill || 'Coming soon on Google Play'}</div>
-      <div class="credit" style="color:${S.end.creditColor}">A product by&nbsp; ${'AMPLI'.split('').map((c, i) => `<span style="color:${AMPLI[i]}">${c}</span>`).join('')}</div></div>`); break;
+      <div class="pill badge"><i class="tri"></i><b><small>${/soon/i.test(S.end.pill||'') ? 'COMING SOON ON' : 'NOW ON'}</small>Google Play</b><i class="shine"></i></div>
+      ${/soon/i.test(S.end.pill||'') ? '' : '<div class="chip">Free to download</div>'}
+      <div class="tap"><i class="rip"></i><i class="rip"></i><span>👆🏻</span></div></div>`); break;
   }
   el._o = obj; g.appendChild(el); return el;
 }
@@ -253,7 +261,13 @@ function render(t) {
     if (o.k === 'end') {
       const k = lt;
       el.querySelectorAll('.credit span').forEach((sp, j) => { const a2 = eOut((k - 3.0 - j * 0.12) / 0.35); sp.style.transform = `translateY(${(1 - a2) * 40}px) scale(${0.5 + 0.5 * a2})`; sp.style.opacity = a2; sp.style.textShadow = `0 0 ${18 + 14 * Math.sin(t * 4 + j)}px ${AMPLI[j]}`; });
-      const pill = el.querySelector('.pill'); const pa = eOut((k - 2.2) / 0.5); pill.style.transform = `scale(${0.6 + 0.4 * pa})`; pill.style.opacity = pa;
+      const pill = el.querySelector('.pill'); const pa = eOut((k - 1.6) / 0.5); pill.style.transform = `scale(${0.6 + 0.4 * pa})`; pill.style.opacity = pa;
+      const sh = clamp((k - 2.4) / 0.8); el.querySelector('.shine').style.left = (-200 + 1200 * sh) + 'px';
+      const ch = el.querySelector('.chip'); if (ch) { const ca = eOut((k - 2.1) / 0.4); ch.style.opacity = ca; ch.style.transform = `translateY(${(1 - ca) * 30}px)`; }
+      const tp = el.querySelector('.tap'), br = pill.getBoundingClientRect(), er = el.getBoundingClientRect(), ta = clamp((k - 3.2) / 0.5);
+      tp.style.top = (pill.offsetTop + 150) + 'px'; tp.style.marginLeft = (220 + 60 * (1 - eOut(ta))) + 'px'; tp.style.opacity = ta;
+      tp.querySelectorAll('.rip').forEach((r, j) => { const rp = clamp((k - 3.6 - j * 0.35) / 0.8); r.style.opacity = rp > 0 && rp < 1 ? 0.7 * (1 - rp) : 0; r.style.transform = `scale(${0.4 + 1.6 * rp})`; });
+      tp.querySelector('span').style.transform = `scale(${k > 3.65 && k < 3.85 ? 0.9 : 1})`;
     }
   });
   // captions

@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "ये गेम नहीं चाहता कि आप जीतें।"
   },
   {
    "vo": "The floor looks safe. It isn't.",
@@ -39,7 +40,8 @@
     -320
    ],
    "l1": "Looks safe",
-   "l2": "It *isn't*"
+   "l2": "It *isn't*",
+   "vo_hi": "ज़मीन सुरक्षित लगती है। पर है नहीं।"
   },
   {
    "vo": "Down you go.",
@@ -52,7 +54,8 @@
    "fx": "punch",
    "tr": "hit",
    "l1": "Death",
-   "l2": "*Number one*"
+   "l2": "*Number one*",
+   "vo_hi": "नीचे गए।"
   },
   {
    "vo": "Try again. And again.",
@@ -64,8 +67,11 @@
    ],
    "fx": "drift",
    "l1": "One more",
-   "l2": "*Try*"
+   "l2": "*Try*",
+   "vo_hi": "फिर कोशिश कीजिए। और फिर।"
   }
  ],
- "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+ "end_vo": "Do Not Die. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "डू नॉट डाई। गूगल प्ले पर फ्री।"
 }

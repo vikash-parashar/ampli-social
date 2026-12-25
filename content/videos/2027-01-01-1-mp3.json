@@ -23,7 +23,8 @@
       "y": 260
      }
     ]
-   ]
+   ],
+   "vo_hi": "गाने भेजने के लिए अब भी केबल ढूँढ रहे हैं?"
   },
   {
    "vo": "Open an address on your laptop, on the same Wi-Fi.",
@@ -40,7 +41,8 @@
     -430
    ],
    "l1": "Wi-Fi transfer",
-   "l2": "*No cable*"
+   "l2": "*No cable*",
+   "vo_hi": "एक ही वाई-फ़ाई पर, लैपटॉप में एक पता खोलिए।"
   },
   {
    "vo": "Drag your songs in, and they land in Ampli.",
@@ -52,7 +54,8 @@
    ],
    "fx": "drift",
    "l1": "Drag",
-   "l2": "*and drop*"
+   "l2": "*and drop*",
+   "vo_hi": "गाने खींचकर डालिए, और वो एम्पली में आ जाएँगे।"
   },
   {
    "vo": "Back up your favourites and settings too.",
@@ -69,8 +72,11 @@
     -430
    ],
    "l1": "Backup",
-   "l2": "Keep *everything*"
+   "l2": "Keep *everything*",
+   "vo_hi": "अपने पसंदीदा गाने और सेटिंग्स का बैकअप भी लीजिए।"
   }
  ],
- "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+ "end_vo": "Ampli. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली। गूगल प्ले पर फ्री।"
 }

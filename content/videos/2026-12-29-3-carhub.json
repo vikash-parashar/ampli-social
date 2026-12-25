@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "सड़क पर कुछ हो जाए, तो किसे पता चलेगा?"
   },
   {
    "vo": "Car Hub watches for a possible crash.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Crash alert",
-   "l2": "*Countdown*"
+   "l2": "*Countdown*",
+   "vo_hi": "कार हब संभावित टक्कर पर नज़र रखता है।"
   },
   {
    "vo": "If you're fine, tap I'm okay.",
@@ -56,7 +58,8 @@
     -300
    ],
    "l1": "I'm okay",
-   "l2": "*Cancel it*"
+   "l2": "*Cancel it*",
+   "vo_hi": "अगर आप ठीक हैं, तो आई एम ओके दबाइए।"
   },
   {
    "vo": "If not, it gets ready to message your family.",
@@ -68,8 +71,11 @@
    ],
    "fx": "drift",
    "l1": "Family",
-   "l2": "*First*"
+   "l2": "*First*",
+   "vo_hi": "वरना ये आपके परिवार को मैसेज भेजने के लिए तैयार हो जाता है।"
   }
  ],
- "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली कार हब। जल्द ही गूगल प्ले पर।"
 }

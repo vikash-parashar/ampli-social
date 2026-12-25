@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "छोटा सा एलियन। बड़े-बड़े जाल।"
   },
   {
    "vo": "Every room hides something new.",
@@ -39,7 +40,8 @@
     -320
    ],
    "l1": "Every room",
-   "l2": "*Something new*"
+   "l2": "*Something new*",
+   "vo_hi": "हर कमरे में कुछ नया छिपा है।"
   },
   {
    "vo": "Learn the traps. Then beat them.",
@@ -51,7 +53,8 @@
    ],
    "fx": "drift",
    "l1": "Learn",
-   "l2": "*Then beat it*"
+   "l2": "*Then beat it*",
+   "vo_hi": "जाल समझिए। फिर उन्हें हराइए।"
   },
   {
    "vo": "How far can you get?",
@@ -63,8 +66,11 @@
    ],
    "fx": "punch",
    "l1": "Do Not Die",
-   "l2": "How *far?*"
+   "l2": "How *far?*",
+   "vo_hi": "आप कितनी दूर जा पाएँगे?"
   }
  ],
- "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+ "end_vo": "Do Not Die. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "डू नॉट डाई। गूगल प्ले पर फ्री।"
 }

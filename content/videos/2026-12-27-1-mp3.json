@@ -23,7 +23,8 @@
       "y": 260
      }
     ]
-   ]
+   ],
+   "vo_hi": "आपका स्टेटस, आपके पसंदीदा गाने के साथ।"
   },
   {
    "vo": "Pick the best thirty seconds of any song.",
@@ -40,7 +41,8 @@
     -420
    ],
    "l1": "Status maker",
-   "l2": "Pick *30 seconds*"
+   "l2": "Pick *30 seconds*",
+   "vo_hi": "किसी भी गाने के सबसे अच्छे तीस सेकंड चुनिए।"
   },
   {
    "vo": "Ampli makes the video for you, ready to share.",
@@ -52,7 +54,8 @@
    ],
    "fx": "drift",
    "l1": "One tap",
-   "l2": "Ready to *share*"
+   "l2": "Ready to *share*",
+   "vo_hi": "एम्पली आपके लिए वीडियो बना देता है, शेयर करने के लिए तैयार।"
   },
   {
    "vo": "Only share music you have the rights to.",
@@ -64,8 +67,11 @@
    ],
    "fx": "still",
    "l1": "Status video",
-   "l2": "From *your* songs"
+   "l2": "From *your* songs",
+   "vo_hi": "सिर्फ़ वही गाने शेयर करें जिनके अधिकार आपके पास हैं।"
   }
  ],
- "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+ "end_vo": "Ampli. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली। गूगल प्ले पर फ्री।"
 }

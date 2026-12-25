@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "अगर आपकी कार का स्टीरियो हिंदी समझे तो?"
   },
   {
    "vo": "Just say Hey Ampli, and ask.",
@@ -39,7 +40,8 @@
     -300
    ],
    "l1": "Voice first",
-   "l2": "*Hey Ampli*"
+   "l2": "*Hey Ampli*",
+   "vo_hi": "बस बोलिए, हे एम्पली, और पूछिए।"
   },
   {
    "vo": "Maps, music and calls, without reaching for buttons.",
@@ -51,7 +53,8 @@
    ],
    "fx": "drift",
    "l1": "Hands free",
-   "l2": "Maps · *music*"
+   "l2": "Maps · *music*",
+   "vo_hi": "मैप, म्यूज़िक और कॉल, बिना बटन दबाए।"
   },
   {
    "vo": "Built for Indian roads.",
@@ -63,8 +66,11 @@
    ],
    "fx": "punch",
    "l1": "Coming soon",
-   "l2": "*Car Hub*"
+   "l2": "*Car Hub*",
+   "vo_hi": "भारतीय सड़कों के लिए बना।"
   }
  ],
- "end_vo": "Ampli Car Hub. Coming soon on Google Play. A product by Ampli."
+ "end_vo": "Ampli Car Hub. Coming soon on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली कार हब। जल्द ही गूगल प्ले पर।"
 }

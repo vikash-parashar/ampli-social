@@ -22,7 +22,8 @@
       "y": 170
      }
     ]
-   ]
+   ],
+   "vo_hi": "साल का आख़िरी चैलेंज।"
   },
   {
    "vo": "Can you make it past the first pit?",
@@ -39,7 +40,8 @@
     -320
    ],
    "l1": "First pit",
-   "l2": "*Past it?*"
+   "l2": "*Past it?*",
+   "vo_hi": "क्या आप पहला गड्ढा पार कर पाएँगे?"
   },
   {
    "vo": "Most runs end in a second.",
@@ -52,7 +54,8 @@
    "fx": "punch",
    "tr": "hit",
    "l1": "One second",
-   "l2": "*Gone*"
+   "l2": "*Gone*",
+   "vo_hi": "ज़्यादातर रन एक सेकंड में ख़त्म हो जाते हैं।"
   },
   {
    "vo": "Start the new year with a win.",
@@ -64,8 +67,11 @@
    ],
    "fx": "drift",
    "l1": "New year",
-   "l2": "*Win it*"
+   "l2": "*Win it*",
+   "vo_hi": "नए साल की शुरुआत जीत से कीजिए।"
   }
  ],
- "end_vo": "Do Not Die. Free on Google Play. A product by Ampli."
+ "end_vo": "Do Not Die. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "डू नॉट डाई। गूगल प्ले पर फ्री।"
 }

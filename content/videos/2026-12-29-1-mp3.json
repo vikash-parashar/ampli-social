@@ -23,7 +23,8 @@
       "y": 260
      }
     ]
-   ]
+   ],
+   "vo_hi": "म्यूज़िक ऐप बदल रहे हैं? ज़ीरो से शुरू मत कीजिए।"
   },
   {
    "vo": "Bring playlists from Spotify, Amazon Music or YouTube Music.",
@@ -40,7 +41,8 @@
     -430
    ],
    "l1": "Bring playlists",
-   "l2": "From *other apps*"
+   "l2": "From *other apps*",
+   "vo_hi": "दूसरे म्यूज़िक ऐप्स से अपनी प्लेलिस्ट ले आइए।"
   },
   {
    "vo": "Use a data file, a list, or even screenshots.",
@@ -57,7 +59,8 @@
     -430
    ],
    "l1": "Any way",
-   "l2": "File · list · *screenshot*"
+   "l2": "File · list · *screenshot*",
+   "vo_hi": "फ़ाइल से, लिस्ट से, या स्क्रीनशॉट से भी।"
   },
   {
    "vo": "Ampli rebuilds them from the songs on your phone. No login.",
@@ -69,8 +72,11 @@
    ],
    "fx": "push",
    "l1": "No login",
-   "l2": "*Your* songs"
+   "l2": "*Your* songs",
+   "vo_hi": "एम्पली आपके फ़ोन के गानों से उन्हें फिर से बना देता है। कोई लॉगिन नहीं।"
   }
  ],
- "end_vo": "Ampli. Free on Google Play. A product by Ampli."
+ "end_vo": "Ampli. Free on Google Play.",
+ "lang": "hi",
+ "end_vo_hi": "एम्पली। गूगल प्ले पर फ्री।"
 }

@@ -27,9 +27,9 @@ spec.shots.forEach((s,i)=>{const len=Math.max(d[i]+0.7,s.min||2.6);const t0=+t.t
  shots.push(sh);vo.push(+(t0+.2).toFixed(2));t=t1;});
 const t0=+t.toFixed(2),t1=+(t+Math.max(5.5,d[n]+1.4)).toFixed(2);
 shots.push({t0,t1,objs:[{k:'end'},dots],cam:[['C',t0,{d:0}],['C',t1,{d:0}]]});vo.push(+(t0+.4).toFixed(2));
-const style={name:spec.id,transition:'hit',tin:.16,tout:.05,letterbox:0,grain:.05,
+const style={name:spec.id,transition:'hit',tin:.16,tout:.05,letterbox:0,grain:0,
  vars:{bg:spec.bg||'#16121B',l1font:'700 34px Inter',l1c:c,l1tt:'uppercase',l1ls:'.3em',l2font:land?'400 84px Anton':'400 104px Anton',l2c:'#fff',l2tt:'uppercase',hl:c,capsh:'0 6px 30px #000',fx:'SCRIM',body:'#111',bezel:'#070709',rim:c+'66',pglow:`0 0 90px ${c}44`,flash:'#fff',...(land?{capTop:'50px'}:{})},
- orbs:[[c,15,25,950,.4],['#7C3AED',85,75,850,.35],[c,70,10,500,.25]],
+ orbs:[[c,15,25,950,.22],['#7C3AED',85,75,850,.16],[c,70,10,500,.12]],
  end:{icon:P.icon,title:P.title,iconShadow:`0 0 0 3px ${c},0 30px 90px ${c}66`,titleFont:'400 100px Anton',titleColor:'#fff',subColor:c,pillBg:'#F43F5E',pillColor:'#fff',creditColor:'#E5E7EB',pill:P.pill,sub:P.sub},dur:t1,shots};
 let js='window.STYLE = '+JSON.stringify(style)+';';
 js=js.replace(/\[\s*"C",\s*([\d.]+),\s*(\{[^}]*\})\s*\]/g,(m,t,o)=>`C(${t},${JSON.parse(o).d},${o})`).replace('"fx":"SCRIM"','"fx":SCRIM');
