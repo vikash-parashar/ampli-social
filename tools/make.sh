@@ -2,6 +2,9 @@
 # bash tools/make.sh content/videos/<id>.json  -> work/<id>/final.mp4
 set -euo pipefail
 spec=$1; id=$(basename "$spec" .json); work=work/$id; mkdir -p "$work/audio"
+# a finished video made elsewhere: spec "file" points to it, nothing to render
+pre=$(python3 -c "import json;print(json.load(open('$spec')).get('file',''))")
+if [ -n "$pre" ]; then cp "$pre" "$work/final.mp4"; echo "using $pre"; exit 0; fi
 python3 tools/tts.py "$spec" "$work"
 node tools/gen.js "$spec" "$work"
 read dur cuts < <(python3 -c "import json;p=json.load(open('$work/plan.json'));print(p['dur'],','.join(map(str,p['cuts'])))")
