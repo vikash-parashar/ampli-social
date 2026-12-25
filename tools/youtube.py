@@ -22,10 +22,7 @@ def token():
 
 def main(spec_path, work):
     spec = json.load(open(spec_path)); prod = json.load(open("products.json"))[spec["product"]]
-    tags = prod["tags"] + ["ampli"]
-    desc = spec.get("caption", "") + "\n\n"
-    if prod["link"]: desc += f"{prod['title']} on Google Play: {prod['link']}\n"
-    desc += "A product by AMPLI · ampliapps.in\n\n" + " ".join("#" + t for t in tags)
+    import desc as D; desc, tags = D.build(spec, "yt")
     body = {"snippet": {"title": spec["title"][:100], "description": desc, "tags": tags, "categoryId": "28" if spec["product"] != "dnd" else "20"},
             "status": {"privacyStatus": spec.get("privacy", "public"), "selfDeclaredMadeForKids": False}}
     at = token(); path = f"{work}/final.mp4"; size = os.path.getsize(path)

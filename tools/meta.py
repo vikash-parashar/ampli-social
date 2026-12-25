@@ -26,13 +26,9 @@ def call(method, url, params=None, data=None, headers=None):
     except urllib.error.HTTPError as e:
         raise SystemExit(f"meta {method} {url.split('?')[0]} -> {e.code}: {e.read().decode()[:500]}")
 
-def caption(spec):
-    prod = json.load(open("products.json"))[spec["product"]]
-    tags = prod["tags"] + ["ampli"]
-    c = spec.get("caption", spec["title"]) + "\n\n"
-    if prod.get("link"): c += f"{prod['title']} on Google Play (link in bio)\n"
-    c += "A product by AMPLI · ampliapps.in\n\n" + " ".join("#" + t.replace(" ", "") for t in tags[:8])
-    return c
+def caption(spec, where="fb"):
+    import desc as D
+    return D.build(spec, where)[0]
 
 def fb_reel(path, text):
     vid = call("POST", f"{G}/{PAGE_ID}/video_reels", {"upload_phase": "start"})["video_id"]
@@ -81,7 +77,7 @@ def main(spec_path, work, which="both", fb_vid=""):
     spec = json.load(open(spec_path)); path = f"{work}/final.mp4"; text = caption(spec); out = {}; ok = True
     try:
         if which in ("fb", "both"): fb_vid = out["fb"] = fb_reel(path, text)
-        if which in ("ig", "both"): out["ig"] = ig_reel(path, text)
+        if which in ("ig", "both"): out["ig"] = ig_reel(path, caption(spec, "ig"))
     except SystemExit as e:
         sys.stderr.write(f"{e}\n"); ok = False
     print(json.dumps(out)); return ok

@@ -1,5 +1,53 @@
 {
- "mp3":{"title":"Ampli MP3 Player","icon":"assets/icons/mp3.png","accent":"#F43F5E","sub":"Your music, no monthly fee.","pill":"Now on Google Play","link":"https://play.google.com/store/apps/details?id=com.vikash.ampli","tags":["musicplayer","offlinemusic","mp3player","android"]},
- "dnd":{"title":"Do Not Die","icon":"assets/icons/dnd.png","accent":"#F59E0B","sub":"How long can you survive?","pill":"Free on Google Play","link":"https://play.google.com/store/apps/details?id=com.ampli.oopsnaut","tags":["mobilegame","androidgames","indiegame","gaming"]},
- "carhub":{"title":"Ampli Car Hub","icon":"assets/icons/carhub.png","accent":"#22D3EE","sub":"Your car, hands-free.","pill":"Coming soon on Google Play","link":"","tags":["carstereo","androidauto","carlauncher","cartech"]}
+ "mp3": {
+  "title": "Ampli MP3 Player",
+  "icon": "assets/icons/mp3.png",
+  "accent": "#F43F5E",
+  "sub": "Your music, no monthly fee.",
+  "pill": "Now on Google Play",
+  "link": "https://play.google.com/store/apps/details?id=com.vikash.ampli",
+  "tags": [
+   "musicplayer",
+   "offlinemusic",
+   "mp3player",
+   "musicapp",
+   "8daudio",
+   "android",
+   "androidapps"
+  ],
+  "about": "offline music player for the songs on your phone: 3D/8D sound, karaoke, lyrics, sleep sounds, private vault, no subscription"
+ },
+ "dnd": {
+  "title": "Do Not Die",
+  "icon": "assets/icons/dnd.png",
+  "accent": "#F59E0B",
+  "sub": "How long can you survive?",
+  "pill": "Free on Google Play",
+  "link": "https://play.google.com/store/apps/details?id=com.ampli.oopsnaut",
+  "tags": [
+   "mobilegame",
+   "androidgames",
+   "indiegame",
+   "platformer",
+   "gaming",
+   "freegames"
+  ],
+  "about": "trap platformer game. One wrong jump and it's over. How long can you survive?"
+ },
+ "carhub": {
+  "title": "Ampli Car Hub",
+  "icon": "assets/icons/carhub.png",
+  "accent": "#22D3EE",
+  "sub": "Your car, hands-free.",
+  "pill": "Coming soon on Google Play",
+  "link": "",
+  "tags": [
+   "carstereo",
+   "androidcarstereo",
+   "cartech",
+   "carlauncher",
+   "android"
+  ],
+  "about": "smart, voice-first home screen for Android car stereos: maps, music, calls, trip cost, crash alert"
+ }
 }
