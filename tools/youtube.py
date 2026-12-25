@@ -23,7 +23,7 @@ def token():
 def main(spec_path, work):
     spec = json.load(open(spec_path)); prod = json.load(open("products.json"))[spec["product"]]
     import desc as D; desc, tags = D.build(spec, "yt")
-    body = {"snippet": {"title": spec["title"][:100], "description": desc, "tags": tags, "categoryId": "28" if spec["product"] != "dnd" else "20"},
+    body = {"snippet": {"title": spec["title"][:100], "description": desc, "tags": tags, "categoryId": "28" if spec["product"] != "dnd" else "20", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": {"privacyStatus": spec.get("privacy", "public"), "selfDeclaredMadeForKids": False}}
     at = token(); path = f"{work}/final.mp4"; size = os.path.getsize(path)
     req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",

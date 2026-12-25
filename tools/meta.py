@@ -62,7 +62,7 @@ def ig_safe(path):
 def ig_reel(path, text):
     path = ig_safe(path); size = os.path.getsize(path)
     cid = call("POST", f"{G}/{IG_USER}/media", {"media_type": "REELS", "upload_type": "resumable",
-             "caption": text, "share_to_feed": "true"})["id"]
+             "caption": text, "share_to_feed": "true", "thumb_offset": "600"})["id"]
     data = open(path, "rb").read()
     for attempt in range(3):  # Instagram's upload host sometimes answers ProcessingFailedError; a fresh container usually works
         try:
@@ -72,7 +72,7 @@ def ig_reel(path, text):
             if attempt == 2: raise
             sys.stderr.write(f"ig upload retry {attempt + 1}: {e}\n"); time.sleep(20)
             cid = call("POST", f"{G}/{IG_USER}/media", {"media_type": "REELS", "upload_type": "resumable",
-                     "caption": text, "share_to_feed": "true"})["id"]
+                     "caption": text, "share_to_feed": "true", "thumb_offset": "600"})["id"]
     for _ in range(60):  # wait up to ~10 min for processing
         st = call("GET", f"{G}/{cid}", {"fields": "status_code,status"})
         if st.get("status_code") == "FINISHED": break
