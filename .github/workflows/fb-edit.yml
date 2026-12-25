@@ -1,0 +1,14 @@
+name: fb-edit
+on:
+  workflow_dispatch:
+    inputs:
+      spec: {description: "content/videos/<id>.json", required: true}
+      video: {description: "Facebook video id", required: true}
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fb_edit.py "${{ inputs.spec }}" "${{ inputs.video }}"
