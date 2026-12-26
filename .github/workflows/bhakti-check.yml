@@ -1,0 +1,14 @@
+name: bhakti-check
+# Checks the Bhakti Katha page token (name, type, expiry) without printing it. Runs when content/bhakti-katha/check.txt changes.
+on:
+  push:
+    paths: ["content/bhakti-katha/check.txt"]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      BHAKTI_PAGE_TOKEN: ${{ secrets.BHAKTI_PAGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: '[ -n "$BHAKTI_PAGE_TOKEN" ] || { echo "BHAKTI_PAGE_TOKEN not set"; exit 1; }; python3 tools/bhakti_check.py'
