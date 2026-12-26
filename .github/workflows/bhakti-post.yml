@@ -1,0 +1,30 @@
+name: bhakti-post
+# Posts every new content/bhakti-katha/queue/*.json to the Bhakti Katha Facebook Page, then moves it to posted/.
+on:
+  push:
+    paths: ["content/bhakti-katha/queue/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: bhakti-post, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    env:
+      BHAKTI_PAGE_TOKEN: ${{ secrets.BHAKTI_PAGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: post queued reels
+        run: |
+          [ -n "$BHAKTI_PAGE_TOKEN" ] || { echo "BHAKTI_PAGE_TOKEN not set"; exit 1; }
+          mkdir -p content/bhakti-katha/posted
+          shopt -s nullglob
+          for f in content/bhakti-katha/queue/*.json; do
+            out=$(python3 tools/bhakti_post.py "$f") && echo "$out" && \
+            python3 -c "import json,sys;d=json.load(open('$f'));d['posted']=json.loads(sys.argv[1]);json.dump(d,open('$f','w'),ensure_ascii=False,indent=1)" "$out" && \
+            git mv "$f" content/bhakti-katha/posted/
+          done
+      - name: save posted log
+        run: |
+          git config user.name "bhakti-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A content/bhakti-katha; git diff --cached --quiet || { git commit -m "bhakti: posted"; git push; }
