@@ -5,7 +5,7 @@ G = "https://graph.facebook.com/v27.0"; TOK = os.environ["BHAKTI_PAGE_TOKEN"]
 def get(path, **p):
     p["access_token"] = TOK
     try: return json.load(urllib.request.urlopen(f"{G}/{path}?{urllib.parse.urlencode(p)}", timeout=60))
-    except urllib.error.HTTPError as e: return {"error": e.read().decode()[:200]}
+    except urllib.error.HTTPError as e: return {"error": e.read().decode()[:700]}
 me = get("me", fields="id,name,followers_count,fan_count")
 print("PAGE", json.dumps(me, ensure_ascii=False))
 for m in ["page_impressions_unique", "page_post_engagements", "page_video_views", "page_follows", "page_daily_follows_unique", "page_views_total"]:
