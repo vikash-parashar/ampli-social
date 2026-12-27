@@ -1,0 +1,14 @@
+name: bhakti-stats
+# Prints Bhakti Katha page and reel stats. Runs when content/bhakti-katha/stats.txt changes.
+on:
+  push:
+    paths: ["content/bhakti-katha/stats.txt"]
+  workflow_dispatch:
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    env:
+      BHAKTI_PAGE_TOKEN: ${{ secrets.BHAKTI_PAGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/bhakti_stats.py
