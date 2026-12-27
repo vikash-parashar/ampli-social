@@ -18,7 +18,7 @@ def call(method, url, params=None, data=None, headers=None):
 def main(spec_path):
     spec = json.load(open(spec_path)); path = spec["file"]
     me = call("GET", f"{G}/me", {"fields": "id,name"}); page = me["id"]
-    if "Bhakti" not in me.get("name", ""): raise SystemExit(f"token is not for the Bhakti Katha page: {me.get('name')}")
+    if page != "1643002005555412": raise SystemExit(f"token is not for the Bhakti Katha page: {me.get('name')}")
     vid = call("POST", f"{G}/{page}/video_reels", {"upload_phase": "start"})["video_id"]
     with open(path, "rb") as f: blob = f.read()
     call("POST", f"https://rupload.facebook.com/video-upload/{V}/{vid}", data=blob,
