@@ -1,8 +1,107 @@
 [
  {
+  "id": "2026-12-26-3-carhub",
+  "yt": {
+   "viewCount": "27",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0",
+   "views": 0,
+   "avgDur": 0,
+   "avgPct": 0,
+   "likes": 0,
+   "shares": 0,
+   "subs": 0,
+   "curve": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "fb": {},
+  "ig": {
+   "views": 8,
+   "reach": 6,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "ig_reels_avg_watch_time": 2504
+  }
+ },
+ {
+  "id": "2026-12-26-2-dnd",
+  "yt": {
+   "viewCount": "23",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0",
+   "views": 0,
+   "avgDur": 0,
+   "avgPct": 0,
+   "likes": 0,
+   "shares": 0,
+   "subs": 0,
+   "curve": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "fb": {},
+  "ig": {
+   "views": 10,
+   "reach": 9,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "ig_reels_avg_watch_time": 1025
+  }
+ },
+ {
+  "id": "2026-12-26-1-mp3",
+  "yt": {
+   "viewCount": "27",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0",
+   "views": 0,
+   "avgDur": 0,
+   "avgPct": 0,
+   "likes": 0,
+   "shares": 0,
+   "subs": 0,
+   "curve": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "fb": {},
+  "ig": {
+   "views": 14,
+   "reach": 9,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "ig_reels_avg_watch_time": 2145
+  }
+ },
+ {
   "id": "2026-12-25-4-mp3-reel-en",
   "yt": {
-   "viewCount": "8",
+   "viewCount": "107",
    "likeCount": "1",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -23,13 +122,13 @@
   },
   "fb": {},
   "ig": {
-   "views": 6,
-   "reach": 4,
+   "views": 8,
+   "reach": 5,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
-   "ig_reels_avg_watch_time": 4954
+   "ig_reels_avg_watch_time": 7063
   }
  },
  {
@@ -49,14 +148,14 @@
  {
   "id": "2026-12-25-2-dnd",
   "yt": {
-   "viewCount": "56",
+   "viewCount": "58",
    "likeCount": "2",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 0,
-   "avgDur": 0,
-   "avgPct": 0,
+   "views": 41,
+   "avgDur": 7,
+   "avgPct": 43.89,
    "likes": 0,
    "shares": 0,
    "subs": 0,
@@ -74,12 +173,12 @@
  {
   "id": "2026-12-25-3-carhub",
   "yt": {
-   "viewCount": "28",
+   "viewCount": "32",
    "likeCount": "2",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 0,
+   "views": 13,
    "avgDur": 0,
    "avgPct": 0,
    "likes": 0,
@@ -99,23 +198,23 @@
  {
   "id": "2026-12-25-1-mp3",
   "yt": {
-   "viewCount": "160",
+   "viewCount": "227",
    "likeCount": "4",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 0,
-   "avgDur": 0,
-   "avgPct": 0,
+   "views": 75,
+   "avgDur": 10,
+   "avgPct": 50.029999999999994,
    "likes": 0,
    "shares": 0,
    "subs": 0,
    "curve": [
-    null,
-    null,
-    null,
-    null,
-    null
+    1.09,
+    0.64,
+    0.55,
+    0.27,
+    0.18
    ]
   },
   "fb": {},
