@@ -20,9 +20,9 @@ window.draw=function(t){X.clearRect(0,0,W,H);const S=P.scenes;let i=S.findIndex(
  dust(t);
  let g=X.createLinearGradient(0,H*.6,0,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.75)');X.fillStyle=g;X.fillRect(0,H*.6,W,H*.4);
  g=X.createLinearGradient(0,0,0,300);g.addColorStop(0,'rgba(0,0,0,.55)');g.addColorStop(1,'rgba(0,0,0,0)');X.fillStyle=g;X.fillRect(0,0,W,300);
- X.save();X.textAlign='center';X.font='800 44px "Noto Sans Devanagari"';X.fillStyle='#ffe0a3';X.shadowColor='#000';X.shadowBlur=10;X.fillText('🪔 भक्ति कथा  •  '+P.title,W/2,130);X.restore();
+ X.save();X.textAlign='center';X.font='800 44px "Noto Sans Devanagari"';X.fillStyle='#ffe0a3';X.shadowColor='#000';X.shadowBlur=10;X.fillText('🪔 '+(P.brand||'भक्ति कथा')+'  •  '+P.title,W/2,130);X.restore();
  if(!end){const ph=sc.ph.find(p=>t>=p.t0-.15&&t<p.t1+.35);if(ph)caption(ph,t)}
  if(t<0.6){X.fillStyle=`rgba(0,0,0,${1-t/.6})`;X.fillRect(0,0,W,H)}
- if(end){const u=Math.min(1,(t-S[S.length-1].t1)/.8);X.fillStyle=`rgba(20,6,2,${.7*u})`;X.fillRect(0,0,W,H);X.save();X.globalAlpha=u;X.textAlign='center';X.shadowColor='#ff9a1f';X.shadowBlur=40;X.font='150px "Tiro Devanagari Hindi"';X.fillStyle='#fff3d6';X.fillText('भक्ति कथा',W/2,H*.44);X.shadowBlur=10;X.font='800 58px "Noto Sans Devanagari"';X.fillStyle='#ffd27a';X.fillText('रोज़ एक नई पावन कहानी',W/2,H*.52);X.font='800 64px "Noto Sans Devanagari"';X.fillStyle='#fff';X.fillText('पेज को Follow करें 🙏',W/2,H*.62);X.restore()}
+ if(end){const u=Math.min(1,(t-S[S.length-1].t1)/.8);X.fillStyle=`rgba(20,6,2,${.7*u})`;X.fillRect(0,0,W,H);X.save();X.globalAlpha=u;X.textAlign='center';X.shadowColor='#ff9a1f';X.shadowBlur=40;X.font='150px "Tiro Devanagari Hindi"';X.fillStyle='#fff3d6';X.fillText(P.brand||'भक्ति कथा',W/2,H*.44);X.shadowBlur=10;X.font='800 58px "Noto Sans Devanagari"';X.fillStyle='#ffd27a';X.fillText('रोज़ एक नई पावन कहानी',W/2,H*.52);X.font='800 64px "Noto Sans Devanagari"';X.fillStyle='#fff';X.fillText('पेज को Follow करें 🙏',W/2,H*.62);X.restore()}
 };
 </script></body></html>

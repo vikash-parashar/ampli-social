@@ -3,6 +3,7 @@
 set -e; id=$1; cd /home/user/bk; A=${id}art; mkdir -p $id/audio
 (cd /home/user/depth && sed "s#/home/user/bk/art/#/home/user/bk/$A/#g" depth.py > depth_x.py && python3 depth_x.py >/dev/null)
 python3 tts2.py $id.json $id >/dev/null
+python3 -c "import json;S=json.load(open('$id.json'));P=json.load(open('$id/plan2.json'));P['brand']=S.get('brand','भक्ति कथा');json.dump(P,open('$id/plan2.json','w'),ensure_ascii=False)"
 read DUR CUTS < <(python3 -c "import json;P=json.load(open('$id/plan2.json'));S=json.load(open('$id.json'));print(P['dur'],','.join(str(round(s['t0'],2)) for s in P['scenes']))")
 python3 -c "import json;S=json.load(open('$id.json'));print(S['music'],S['key'],S['bpm'])" > $id/m.txt; read FL KEY BPM < $id/m.txt
 python3 /home/user/ampli-social/tools/score.py $id --cuts $CUTS --dur $DUR --flavor $FL --key $KEY --bpm $BPM --seed 11 >/dev/null
