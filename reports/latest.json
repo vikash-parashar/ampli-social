@@ -1,8 +1,83 @@
 [
  {
+  "id": "2026-12-28-3-carhub",
+  "yt": {
+   "viewCount": "9",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0",
+   "views": 0,
+   "avgDur": 0,
+   "avgPct": 0,
+   "likes": 0,
+   "shares": 0,
+   "subs": 0,
+   "curve": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "fb": {},
+  "ig": {}
+ },
+ {
+  "id": "2026-12-28-2-dnd",
+  "yt": {
+   "viewCount": "56",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0",
+   "views": 0,
+   "avgDur": 0,
+   "avgPct": 0,
+   "likes": 0,
+   "shares": 0,
+   "subs": 0,
+   "curve": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "fb": {},
+  "ig": {}
+ },
+ {
+  "id": "2026-12-28-1-mp3",
+  "yt": {
+   "viewCount": "12",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0",
+   "views": 0,
+   "avgDur": 0,
+   "avgPct": 0,
+   "likes": 0,
+   "shares": 0,
+   "subs": 0,
+   "curve": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "fb": {},
+  "ig": {}
+ },
+ {
   "id": "2026-12-27-3-carhub",
   "yt": {
-   "viewCount": "28",
+   "viewCount": "29",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -27,7 +102,7 @@
  {
   "id": "2026-12-27-2-dnd",
   "yt": {
-   "viewCount": "72",
+   "viewCount": "70",
    "likeCount": "1",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -52,7 +127,7 @@
  {
   "id": "2026-12-27-1-mp3",
   "yt": {
-   "viewCount": "101",
+   "viewCount": "106",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -77,14 +152,14 @@
  {
   "id": "2026-12-26-3-carhub",
   "yt": {
-   "viewCount": "30",
+   "viewCount": "32",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 0,
-   "avgDur": 0,
-   "avgPct": 0,
+   "views": 29,
+   "avgDur": 7,
+   "avgPct": 37.66,
    "likes": 0,
    "shares": 0,
    "subs": 0,
@@ -107,9 +182,9 @@
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 0,
-   "avgDur": 0,
-   "avgPct": 0,
+   "views": 23,
+   "avgDur": 15,
+   "avgPct": 77.22,
    "likes": 0,
    "shares": 0,
    "subs": 0,
@@ -132,9 +207,9 @@
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 0,
-   "avgDur": 0,
-   "avgPct": 0,
+   "views": 27,
+   "avgDur": 7,
+   "avgPct": 32.39,
    "likes": 0,
    "shares": 0,
    "subs": 0,
@@ -152,23 +227,23 @@
  {
   "id": "2026-12-25-4-mp3-reel-en",
   "yt": {
-   "viewCount": "109",
+   "viewCount": "110",
    "likeCount": "1",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 14,
-   "avgDur": 13,
-   "avgPct": 43.19,
+   "views": 109,
+   "avgDur": 14,
+   "avgPct": 47.41,
    "likes": 1,
    "shares": 0,
    "subs": 0,
    "curve": [
-    null,
-    null,
-    null,
-    null,
-    null
+    1.06,
+    0.71,
+    0.35,
+    0.24,
+    0.12
    ]
   },
   "fb": {},
@@ -188,7 +263,7 @@
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 57,
+   "views": 58,
    "avgDur": 11,
    "avgPct": 72.97,
    "likes": 2,
@@ -214,17 +289,17 @@
    "favoriteCount": "0",
    "commentCount": "0",
    "views": 32,
-   "avgDur": 12,
-   "avgPct": 58.41,
+   "avgDur": 11,
+   "avgPct": 55.44,
    "likes": 2,
    "shares": 0,
    "subs": 0,
    "curve": [
-    null,
-    null,
-    null,
-    null,
-    null
+    1,
+    1,
+    0.4,
+    0.4,
+    0.1
    ]
   },
   "fb": {},
@@ -233,23 +308,23 @@
  {
   "id": "2026-12-25-1-mp3",
   "yt": {
-   "viewCount": "238",
+   "viewCount": "251",
    "likeCount": "4",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0",
-   "views": 172,
-   "avgDur": 15,
-   "avgPct": 72.3,
+   "views": 228,
+   "avgDur": 24,
+   "avgPct": 115.79000000000002,
    "likes": 4,
    "shares": 0,
    "subs": 1,
    "curve": [
-    1.29,
-    0.98,
-    0.73,
-    0.56,
-    0.4
+    1.7,
+    1.46,
+    1.18,
+    1,
+    0.83
    ]
   },
   "fb": {},
